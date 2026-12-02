@@ -181,6 +181,30 @@ const EVENTOS=[
   "desc": "Encuentro virtual para resolver consultas, intercambiar experiencias y avanzar hacia tu certificación Teacher Mentor  / Mentor Docente junto a un Mentor Docente de la Academia RGM.\n\nSi estás cerrando tu proceso, prepara: El Documento Entregable para ser Evaluado.",
   "flyer": "",
   "foto": "/es/encuentros/agenda/img/sello-academia.webp?v=2"
+ },
+ {
+  "id": "2027-01-28-mentoria-portugues",
+  "titulo": "Falemos de Mentoria em Português",
+  "inicio": "2027-01-28T15:00:00-03:00",
+  "desc": "EN IDIOMA PORTUGUÉS · 18:00 hs Portugal / 15:00 hs Brasil\n\nVamos explorar os conteúdos mais relevantes dos GUIAS FUNCIONAIS DA MENTORIA com o acompanhamento da Expert Mentor Fernanda Ferreira. Este é o espaço ideal para descobrir o mundo da Mentoria e criar laços com colegas dedicados ao desenvolvimento humano.\n\nEm cada sessão, a Fernanda receberá Convidados Especiais de diferentes nichos de mercado para partilhar experiências e aprender diretamente com Especialistas Certificados.\n\nContamos consigo!",
+  "flyer": "",
+  "foto": "/es/encuentros/agenda/img/fernanda-ferreira.webp?v=2"
+ },
+ {
+  "id": "2027-02-25-mentoria-portugues",
+  "titulo": "Falemos de Mentoria em Português",
+  "inicio": "2027-02-25T15:00:00-03:00",
+  "desc": "EN IDIOMA PORTUGUÉS · 18:00 hs Portugal / 15:00 hs Brasil\n\nVamos explorar os conteúdos mais relevantes dos GUIAS FUNCIONAIS DA MENTORIA com o acompanhamento da Expert Mentor Fernanda Ferreira. Este é o espaço ideal para descobrir o mundo da Mentoria e criar laços com colegas dedicados ao desenvolvimento humano.\n\nEm cada sessão, a Fernanda receberá Convidados Especiais de diferentes nichos de mercado para partilhar experiências e aprender diretamente com Especialistas Certificados.\n\nContamos consigo!",
+  "flyer": "",
+  "foto": "/es/encuentros/agenda/img/fernanda-ferreira.webp?v=2"
+ },
+ {
+  "id": "2027-03-25-mentoria-portugues",
+  "titulo": "Falemos de Mentoria em Português",
+  "inicio": "2027-03-25T15:00:00-03:00",
+  "desc": "EN IDIOMA PORTUGUÉS · 18:00 hs Portugal / 15:00 hs Brasil\n\nVamos explorar os conteúdos mais relevantes dos GUIAS FUNCIONAIS DA MENTORIA com o acompanhamento da Expert Mentor Fernanda Ferreira. Este é o espaço ideal para descobrir o mundo da Mentoria e criar laços com colegas dedicados ao desenvolvimento humano.\n\nEm cada sessão, a Fernanda receberá Convidados Especiais de diferentes nichos de mercado para partilhar experiências e aprender diretamente com Especialistas Certificados.\n\nContamos consigo!",
+  "flyer": "",
+  "foto": "/es/encuentros/agenda/img/fernanda-ferreira.webp?v=2"
  }
 ];
 const ABIERTA=!!WEB3FORMS_KEY;
@@ -240,7 +264,7 @@ function tarjeta(ev){
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
       ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
-    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':'')+(/duo/.test(ev.foto)?' ag-alto':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
+    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':'')+(/duo|fernanda/.test(ev.foto)?' ag-alto':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
 }
 function render(foco){
   const ahora=Date.now();
