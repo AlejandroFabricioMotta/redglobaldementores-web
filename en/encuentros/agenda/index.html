@@ -87,13 +87,6 @@ const S={"flyeralt": "Meeting flyer: ", "loc": "en-GB", "btn": "Register", "btns
 const LANG="en";
 const EVENTOS=[
  {
-  "id": "2026-12-03-mujeres-lideres",
-  "titulo": "The Journey of Women's Leadership",
-  "inicio": "2026-12-03T15:00:00-03:00",
-  "desc": "A forum on the challenges and contributions of women's leadership. A space of resonance, leadership and collective empowerment.",
-  "flyer": ""
- },
- {
   "id": "2026-12-07-consultas",
   "titulo": "Open Q&A sessions",
   "inicio": "2026-12-07T15:00:00-03:00",
@@ -104,7 +97,7 @@ const EVENTOS=[
   "id": "2026-12-10-laboratorio",
   "titulo": "Mentoring Tools Lab",
   "inicio": "2026-12-10T15:00:00-03:00",
-  "desc": "\"Expanding your toolbox for limitless mastery\". In this space, Expert Mentors share their experience of using these tools.",
+  "desc": "\"Expanding your toolbox for limitless mastery\". In this space, Expert Mentors share their experience of using these tools.\n\nThis Thursday, 10 December, the 11th meeting of the “Mentoring Tools” Lab: fellow members of the network will explain tools to support human and organisational development.\n\nOn this occasion, our speakers will be:\n· Fernanda Ferreira, who will present “Letter to the Future Self”.\n· Marcela Barbitta, who will share “Habit Design”.\n· Saxa Stefani, who will show us “Emotional Tracking”.\n\nThe meeting will be hosted by María Ortiz López.\n\nWe look forward to seeing you at this meeting of learning, collaboration, presence and shared experiences.\n\nRemember: 10 December\n13:00 Colombia (GMT-5)\n13:00 Miami (GMT-5)\n15:00 Argentina (GMT-3)\n19:00 Spain (GMT+1)",
   "flyer": ""
  },
  {
@@ -184,7 +177,7 @@ function tarjeta(ev){
       h('h3',{},ev.titulo),
       h('p',{class:'ag-cuando'},cap(cuando(d))),
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
-      ev.desc&&h('p',{class:'ag-desc'},ev.desc),
+      ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)));
 }
 function render(foco){
