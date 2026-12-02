@@ -106,9 +106,9 @@ const EVENTOS=[
   "id": "2026-12-14-consultas",
   "titulo": "Espaços para esclarecer dúvidas - TEACHER MENTOR",
   "inicio": "2026-12-14T15:00:00-03:00",
-  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com um Mentor Docente da Academia RGM.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
+  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com a Teacher Mentor Maria Ortiz López.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
   "flyer": "",
-  "foto": "/es/encuentros/agenda/img/sello-academia.webp?v=2"
+  "foto": "/es/encuentros/agenda/img/maria-ortiz.webp?v=2"
  },
  {
   "id": "2026-12-17-fin-de-anio",
@@ -162,25 +162,25 @@ const EVENTOS=[
   "id": "2027-01-25-consultas-tm",
   "titulo": "Espaços para esclarecer dúvidas - TEACHER MENTOR",
   "inicio": "2027-01-25T15:00:00-03:00",
-  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com um Mentor Docente da Academia RGM.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
+  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com a Teacher Mentor Maria Ortiz López.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
   "flyer": "",
-  "foto": "/es/encuentros/agenda/img/sello-academia.webp?v=2"
+  "foto": "/es/encuentros/agenda/img/maria-ortiz.webp?v=2"
  },
  {
   "id": "2027-02-22-consultas-tm",
   "titulo": "Espaços para esclarecer dúvidas - TEACHER MENTOR",
   "inicio": "2027-02-22T15:00:00-03:00",
-  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com um Mentor Docente da Academia RGM.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
+  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com a Teacher Mentor Maria Ortiz López.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
   "flyer": "",
-  "foto": "/es/encuentros/agenda/img/sello-academia.webp?v=2"
+  "foto": "/es/encuentros/agenda/img/maria-ortiz.webp?v=2"
  },
  {
   "id": "2027-03-22-consultas-tm",
   "titulo": "Espaços para esclarecer dúvidas - TEACHER MENTOR",
   "inicio": "2027-03-22T15:00:00-03:00",
-  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com um Mentor Docente da Academia RGM.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
+  "desc": "Encontro virtual para esclarecer dúvidas, trocar experiências e avançar na sua certificação Teacher Mentor / Mentor Docente, com a Teacher Mentor Maria Ortiz López.\n\nSe está a concluir o seu processo, prepare: O Documento Entregável para ser avaliado.",
   "flyer": "",
-  "foto": "/es/encuentros/agenda/img/sello-academia.webp?v=2"
+  "foto": "/es/encuentros/agenda/img/maria-ortiz.webp?v=2"
  },
  {
   "id": "2027-01-28-mentoria-portugues",
@@ -264,7 +264,7 @@ function tarjeta(ev){
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
       ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'+(/^(EN IDIOMA|EM PORTUGUÊS|IN PORTUGUESE)/.test(b)?' ag-idioma':'')},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
-    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':'')+(/duo|fernanda/.test(ev.foto)?' ag-alto':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
+    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':'')+(/duo|fernanda|ortiz/.test(ev.foto)?' ag-alto':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
 }
 function render(foco){
   const ahora=Date.now();
