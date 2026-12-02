@@ -12,7 +12,7 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://www.redglobaldementores.org/en/encuentros/agenda/">
 <link rel="stylesheet" href="../encuentros.css">
-<link rel="stylesheet" href="agenda.css?v=20261202b">
+<link rel="stylesheet" href="agenda.css?v=20261202c">
 </head>
 <body>
 <div class="barra"><div class="contenedor barra__in"><a href="../../">← Global Mentoring Network</a><span>RGM Meetings · Payments and administration: Holding Mentors LLC</span></div></div>
@@ -92,7 +92,7 @@ const EVENTOS=[
   "inicio": "2026-12-07T15:00:00-03:00",
   "desc": "Virtual meeting to ask questions, share experiences and move towards your Expert Mentor certification with a Teacher Mentor from the RGM Academy.\n\nIf you are finishing your process, prepare: Storytelling Video, Mentoring Session, Case Analysis, Value Proposal/Map and your LinkedIn updated as a mentor.",
   "flyer": "",
-  "foto": ""
+  "foto": "/es/encuentros/agenda/img/sello-academia.webp"
  },
  {
   "id": "2026-12-10-laboratorio",
@@ -108,7 +108,7 @@ const EVENTOS=[
   "inicio": "2026-12-14T15:00:00-03:00",
   "desc": "Virtual meeting to ask questions, share experiences and move towards your Expert Mentor certification with a Teacher Mentor from the RGM Academy.\n\nIf you are finishing your process, prepare: Storytelling Video, Mentoring Session, Case Analysis, Value Proposal/Map and your LinkedIn updated as a mentor.",
   "flyer": "",
-  "foto": ""
+  "foto": "/es/encuentros/agenda/img/sello-academia.webp"
  },
  {
   "id": "2026-12-17-fin-de-anio",
@@ -184,7 +184,7 @@ function tarjeta(ev){
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
       ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
-    ev.foto&&h('img',{class:'ag-foto',src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
+    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
 }
 function render(foco){
   const ahora=Date.now();
