@@ -132,7 +132,7 @@ const EVENTOS=[
   "inicio": "2027-01-14T15:00:00-03:00",
   "desc": "Um percurso rumo ao autoconhecimento, à autonomia e à liderança consciente\n\nInauguramos o nosso ciclo 2027 com um espaço de reflexão profunda para transformar a sua experiência de vida em aprendizagem, clareza e propósito.\n\nAcompanhe-nos neste encontro de abertura, com duas referências que trarão olhares complementares sobre a nossa identidade e capacidade de escolha:\n\n• Nelson Rueda (Diretor da Academia Global RGM): vai guiar-nos pelos doze princípios do jogo da vida, um modelo revelador sobre a individualidade, as nossas escolhas e a transcendência.\n• Fernanda Ferreira: vai convidar-nos a responder a uma pergunta essencial — Quem sou eu quando ninguém precisa de mim? — explorando os arquétipos da Protetora, da Cuidadora e da Governante, para aprendermos a proteger sem controlar, cuidar sem desaparecer e governar sem dominar.\n\nPorque liderar também significa aprender a escolher-nos e a construir uma vida em que crescer não implique deixar de viver.\n\nAbramos juntos 2027 com maior consciência, autonomia e direção. Esperamos por si!",
   "flyer": "",
-  "foto": ""
+  "foto": "/es/encuentros/agenda/img/duo-ferreira-rueda.webp?v=2"
  }
 ];
 const ABIERTA=!!WEB3FORMS_KEY;
@@ -192,7 +192,7 @@ function tarjeta(ev){
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
       ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
-    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
+    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo|duo/.test(ev.foto)?' ag-contain':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
 }
 function render(foco){
   const ahora=Date.now();
