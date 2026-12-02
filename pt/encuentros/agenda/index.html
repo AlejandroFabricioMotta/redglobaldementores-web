@@ -12,7 +12,7 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://www.redglobaldementores.org/pt/encuentros/agenda/">
 <link rel="stylesheet" href="../encuentros.css">
-<link rel="stylesheet" href="agenda.css?v=20261202k">
+<link rel="stylesheet" href="agenda.css?v=20261202l">
 </head>
 <body>
 <div class="barra"><div class="contenedor barra__in"><a href="../../">← Rede Global de Mentores</a><span>Encontros RGM · Pagamentos e administração: Holding Mentors LLC</span></div></div>
@@ -262,7 +262,7 @@ function tarjeta(ev){
       h('h3',{},ev.titulo),
       h('p',{class:'ag-cuando'},cap(cuando(d))),
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
-      ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
+      ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'+(/^(EN IDIOMA|EM PORTUGUÊS|IN PORTUGUESE)/.test(b)?' ag-idioma':'')},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
     ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':'')+(/duo|fernanda/.test(ev.foto)?' ag-alto':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
 }
