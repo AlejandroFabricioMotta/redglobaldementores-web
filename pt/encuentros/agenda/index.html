@@ -87,13 +87,6 @@ const S={"flyeralt": "Cartaz do encontro: ", "loc": "pt-PT", "btn": "Inscrever-m
 const LANG="pt";
 const EVENTOS=[
  {
-  "id": "2026-12-03-mujeres-lideres",
-  "titulo": "A viagem da liderança feminina",
-  "inicio": "2026-12-03T15:00:00-03:00",
-  "desc": "Fórum sobre os desafios e os contributos da liderança feminina. Um espaço de ressonância, liderança e capacitação coletiva.",
-  "flyer": ""
- },
- {
   "id": "2026-12-07-consultas",
   "titulo": "Espaços para esclarecer dúvidas",
   "inicio": "2026-12-07T15:00:00-03:00",
@@ -104,7 +97,7 @@ const EVENTOS=[
   "id": "2026-12-10-laboratorio",
   "titulo": "Laboratório de Ferramentas de Mentoria",
   "inicio": "2026-12-10T15:00:00-03:00",
-  "desc": "\"Expandir a sua caixa de recursos para uma maestria sem limites\". Neste espaço, Mentores Especialistas contam-nos a sua experiência na utilização destas ferramentas.",
+  "desc": "\"Expandir a sua caixa de recursos para uma maestria sem limites\". Neste espaço, Mentores Especialistas contam-nos a sua experiência na utilização destas ferramentas.\n\nEsta quinta-feira, 10 de dezembro, XI Encontro do Laboratório de “Ferramentas de Mentoria”: colegas da rede vão explicar-nos ferramentas para o acompanhamento do desenvolvimento humano e organizacional.\n\nNesta ocasião, contaremos como oradores com:\n· Fernanda Ferreira, que nos apresentará “Carta ao Eu futuro”.\n· Marcela Barbitta, que partilhará connosco “Desenho de hábitos”.\n· Saxa Stefani, que nos mostrará “Registo emocional”.\n\nO encontro será orientado por María Ortiz López.\n\nEsperamos por si neste encontro de aprendizagem, colaboração, presença e experiências partilhadas.\n\nLembre-se: 10 de dezembro\n13h Colômbia (GMT-5)\n13h Miami (GMT-5)\n15h Argentina (GMT-3)\n19h Espanha (GMT+1)",
   "flyer": ""
  },
  {
@@ -184,7 +177,7 @@ function tarjeta(ev){
       h('h3',{},ev.titulo),
       h('p',{class:'ag-cuando'},cap(cuando(d))),
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
-      ev.desc&&h('p',{class:'ag-desc'},ev.desc),
+      ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)));
 }
 function render(foco){
