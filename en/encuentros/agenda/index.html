@@ -12,7 +12,7 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://www.redglobaldementores.org/en/encuentros/agenda/">
 <link rel="stylesheet" href="../encuentros.css">
-<link rel="stylesheet" href="agenda.css?v=20261202j">
+<link rel="stylesheet" href="agenda.css?v=20261202k">
 </head>
 <body>
 <div class="barra"><div class="contenedor barra__in"><a href="../../">← Global Mentoring Network</a><span>RGM Meetings · Payments and administration: Holding Mentors LLC</span></div></div>
@@ -132,7 +132,7 @@ const EVENTOS=[
   "inicio": "2027-01-14T15:00:00-03:00",
   "desc": "A path towards self-knowledge, autonomy and conscious leadership\n\nWe open our 2027 cycle with a space for deep reflection to turn your life experience into learning, clarity and purpose.\n\nJoin us at this opening meeting with two guests who will offer complementary perspectives on our identity and our capacity to choose:\n\n• Nelson Rueda (Director of the RGM Global Academy): will guide us through the twelve principles of the game of life, a revealing model about individuality, our choices and transcendence.\n• Fernanda Ferreira: will invite us to answer an essential question — Who am I when no one needs me? — exploring the archetypes of the Protector, the Caregiver and the Ruler, to learn to protect without controlling, care without disappearing and rule without dominating.\n\nBecause leading also means learning to choose ourselves and to build a life where growing does not mean ceasing to live.\n\nLet's open 2027 together with greater awareness, autonomy and direction. We look forward to seeing you!",
   "flyer": "",
-  "foto": "/es/encuentros/agenda/img/duo-ferreira-rueda.webp?v=2"
+  "foto": "/es/encuentros/agenda/img/duo-ferreira-rueda-completo.webp?v=2"
  }
 ];
 const ABIERTA=!!WEB3FORMS_KEY;
@@ -192,7 +192,7 @@ function tarjeta(ev){
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
       ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
-    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo|duo/.test(ev.foto)?' ag-contain':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
+    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':'')+(/duo/.test(ev.foto)?' ag-alto':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
 }
 function render(foco){
   const ahora=Date.now();
