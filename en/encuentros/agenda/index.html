@@ -12,7 +12,7 @@
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://www.redglobaldementores.org/en/encuentros/agenda/">
 <link rel="stylesheet" href="../encuentros.css">
-<link rel="stylesheet" href="agenda.css?v=20261202d">
+<link rel="stylesheet" href="agenda.css?v=20261202e">
 </head>
 <body>
 <div class="barra"><div class="contenedor barra__in"><a href="../../">← Global Mentoring Network</a><span>RGM Meetings · Payments and administration: Holding Mentors LLC</span></div></div>
@@ -100,7 +100,7 @@ const EVENTOS=[
   "inicio": "2026-12-10T15:00:00-03:00",
   "desc": "\"Expanding your toolbox for limitless mastery\". In this space, Expert Mentors share their experience of using these tools.\n\nThis Thursday, 10 December, the 11th meeting of the “Mentoring Tools” Lab: fellow members of the network will explain tools to support human and organisational development.\n\nOn this occasion, our speakers will be:\n· Fernanda Ferreira, who will present “Letter to the Future Self”.\n· Marcela Barbitta, who will share “Habit Design”.\n· Saxa Stefani, who will show us “Emotional Tracking”.\n\nThe meeting will be hosted by María Ortiz López.\n\nWe look forward to seeing you at this meeting of learning, collaboration, presence and shared experiences.\n\nRemember: 10 December\n13:00 Colombia (GMT-5)\n13:00 Miami (GMT-5)\n15:00 Argentina (GMT-3)\n19:00 Spain (GMT+1)",
   "flyer": "",
-  "foto": ""
+  "foto": "/es/encuentros/agenda/img/tapa-libro1.webp"
  },
  {
   "id": "2026-12-14-consultas",
@@ -116,7 +116,7 @@ const EVENTOS=[
   "inicio": "2026-12-17T15:00:00-03:00",
   "desc": "The time has come to gather as a community to celebrate the path we have travelled and to shape together the future of the Global Mentoring Network. In this special 90-minute meeting, we will share:\n\n• 2026 Review: A look back at the milestones, lessons and most meaningful moments of the year.\n• \"Active Legacy\" Awards: A special recognition of those who, through their commitment and contribution, leave their mark on our community.\n• 2027 Outlook: The vision, challenges and opportunities of the new cycle that begins.\n\nA space of gratitude, inspiration and human connection to close the year together. Register and be part of it!",
   "flyer": "",
-  "foto": ""
+  "foto": "/es/encuentros/agenda/img/logo-rgm.webp"
  },
  {
   "id": "2026-12-19-neurociencia",
@@ -184,7 +184,7 @@ function tarjeta(ev){
       loc&&h('p',{class:'ag-local'},S.yourtime+loc),
       ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
-    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
+    ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
 }
 function render(foco){
   const ahora=Date.now();
