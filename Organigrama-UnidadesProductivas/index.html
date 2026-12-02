@@ -45,6 +45,28 @@ function ajustarUnidades(){
     if(a&&b&&a.cells.length===b.cells.length)for(var i=1;i<a.cells.length;i++){a.cells[i].innerHTML=b.cells[i].innerHTML;a.cells[i].className=b.cells[i].className}
   });
 }
+// Apartado «Agentes del Holding» (2/12/2026): agentes que atienden a todo el ecosistema, no a una unidad.
+// Se agrega al abrir la página (no toca el contenido cifrado). Es idempotente: si el organigrama regenerado ya lo trae, no duplica.
+function agregarHolding(){
+  var yaEsta=Array.prototype.slice.call(document.querySelectorAll("h2")).some(function(h){return /Agentes del Holding/.test(h.textContent)});
+  if(yaEsta)return;
+  var H=[["Holding · Agente de IT","Tecnología, automatización, integraciones, respaldos y seguridad de todo el ecosistema."],
+         ["Holding · Agente de Gobernanza, Ética y Legales","Carta Magna, códigos de ética, gobernanza y marco legal de la organización."],
+         ["Holding · Agente de Alianzas y Convenios","Cartas, convenios y cesiones con universidades y organizaciones."]];
+  var ref=Array.prototype.slice.call(document.querySelectorAll("section")).filter(function(x){var h=x.querySelector("h2");return h&&/Qué recurso sirve a qué unidad/.test(h.textContent)})[0];
+  var s=document.createElement("section"); s.id="holding-agentes";
+  var h2=document.createElement("h2"); h2.textContent="Agentes del Holding";
+  var p=document.createElement("p"); p.className="txt"; p.textContent="Atienden a todo el ecosistema, no a una unidad productiva. Trabajan junto a los agentes compartidos y a los propios de cada unidad.";
+  var g=document.createElement("div"); g.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px";
+  H.forEach(function(a){
+    var c=document.createElement("div"); c.style.cssText="border:2px dashed var(--gold);background:var(--gold-soft);border-radius:10px;padding:12px 14px";
+    var b=document.createElement("b"); b.textContent=a[0]; b.style.display="block";
+    var t=document.createElement("div"); t.textContent=a[1]; t.style.cssText="font-size:.92em;margin-top:4px";
+    c.appendChild(b); c.appendChild(t); g.appendChild(c);
+  });
+  s.appendChild(h2); s.appendChild(p); s.appendChild(g);
+  if(ref)ref.parentNode.insertBefore(s,ref); else (document.querySelector(".wrap")||document.body).appendChild(s);
+}
 function d(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
 var K="rgm_priv";
 async function abrir(pw){
@@ -53,7 +75,7 @@ async function abrir(pw){
   var t=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
   var x=await new Response(new Blob([t]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
   document.open();document.write(x);document.close();
-  [0,300,1500].forEach(function(ms){setTimeout(function(){try{ajustarUnidades()}catch(x){}},ms)});
+  [0,300,1500].forEach(function(ms){setTimeout(function(){try{ajustarUnidades()}catch(x){}try{agregarHolding()}catch(x){}},ms)});
 }
 var f=document.getElementById("f"),e=document.getElementById("e"),b=document.getElementById("b");
 var g=null;try{g=sessionStorage.getItem(K)}catch(z){}
