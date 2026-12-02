@@ -58,5 +58,5 @@ dialog.ag-dlg::backdrop{background:rgba(20,5,12,.7)}
 .ag-foto{position:absolute;top:0;right:0;width:min(46%,420px);height:100%;max-width:none;object-fit:cover;object-position:50% 22%;opacity:.8;pointer-events:none;border:0;border-radius:0;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 38%,#000 72%),linear-gradient(to bottom,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 38%,#000 72%),linear-gradient(to bottom,#000 70%,transparent 100%);mask-composite:intersect}
 @media(max-width:900px){.ag-foto{display:none}}
 
-/* Sello de la Academia (Espacios para hacer consultas): a la derecha, difuminado hacia el centro */
-.ag-foto.ag-sello{width:min(34%,300px);object-fit:contain;object-position:right 28px center;padding:16px 0;box-sizing:border-box;opacity:.85;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.6) 35%,#000 70%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.6) 35%,#000 70%);-webkit-mask-composite:source-over;mask-composite:add}
+/* Sello de la Academia (Espacios para hacer consultas): arriba a la derecha, difuminado hacia el centro */
+.ag-foto.ag-sello{width:210px;height:210px;top:14px;right:18px;bottom:auto;object-fit:contain;object-position:center;padding:0;opacity:.85;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.6) 30%,#000 62%);mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.6) 30%,#000 62%);-webkit-mask-composite:source-over;mask-composite:add}
