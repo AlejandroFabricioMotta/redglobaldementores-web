@@ -51,3 +51,9 @@ dialog.ag-dlg::backdrop{background:rgba(20,5,12,.7)}
 
 .ag-flyer{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--oro);align-self:start}
 @media(max-width:620px){.ag-flyer{max-width:260px}}
+
+/* Foto del orador: a la derecha, con degradé hacia el centro (misma técnica que la portada) */
+.ag-evento.ag-con-foto{position:relative;overflow:hidden}
+.ag-evento.ag-con-foto>.ag-tile,.ag-evento.ag-con-foto>.ag-cuerpo{position:relative;z-index:1}
+.ag-foto{position:absolute;top:0;right:0;width:min(46%,420px);height:100%;max-width:none;object-fit:cover;object-position:50% 22%;opacity:.8;pointer-events:none;border:0;border-radius:0;-webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 38%,#000 72%),linear-gradient(to bottom,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.55) 38%,#000 72%),linear-gradient(to bottom,#000 70%,transparent 100%);mask-composite:intersect}
+@media(max-width:900px){.ag-foto{display:none}}
