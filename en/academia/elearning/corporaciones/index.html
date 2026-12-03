@@ -28,6 +28,75 @@
 .refl{max-width:860px;margin:0 auto 44px}
 .refl h3{margin:.2em 0 .4em}
 @media(max-width:700px){.libro{grid-template-columns:1fr;text-align:center}.libro img{max-width:220px;margin:0 auto}.libro .botones{justify-content:center}.tomos{grid-template-columns:1fr}}
+/*MENTOR-CORP-CSS*/
+.me-intro{max-width:860px;margin:0 auto}
+.me-intro p{margin:0 0 1em}
+.me-obj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:start;max-width:1040px;margin:0 auto}
+.me-obj .video{margin:0;max-width:none}
+.video.vert{aspect-ratio:9/16;max-width:340px;margin-left:auto;margin-right:auto}.me-obj .video.vert{max-width:340px}.vwrap{margin:24px auto 0}.vwrap .video{margin:0 auto}.me-obj .vwrap{margin:0}.me-vnote{margin:8px 0 0;text-align:center;font-size:.85rem;opacity:.8}
+.me-obj p{margin:0 0 1em;line-height:1.65}
+.me-obj .me-cert{font-weight:600}
+.me-mapa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1040px;margin:30px auto 0}
+.me-mapa a{display:block;padding:16px 16px 18px;border-radius:12px;background:rgba(255,255,255,.07);color:inherit;text-decoration:none;border:1px solid rgba(255,255,255,.14);transition:background .2s,transform .2s}
+.me-mapa a:hover,.me-mapa a:focus-visible{background:rgba(201,182,74,.2);transform:translateY(-2px);outline:none}
+.me-mapa b{display:block;font:700 .78rem Poppins,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#c9b64a;margin-bottom:6px}
+.me-mapa span{font-size:.95rem;line-height:1.35}
+.me-banner{text-align:center;max-width:860px;margin:0 auto 38px}
+.me-banner h2{margin:.2em 0 .5em}
+.me-banner p{margin:0;line-height:1.65;opacity:.92}
+.me-sub{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:34px;align-items:start;max-width:1040px;margin:0 auto;padding:28px 0;border-top:1px solid rgba(31,37,85,.14)}
+.me-sub:first-of-type{border-top:0}
+.me-sub.inv{grid-template-columns:minmax(0,1fr) minmax(0,300px)}
+.me-sub.inv img{order:2}
+.me-sub img{width:100%;height:auto;border-radius:10px;box-shadow:0 10px 28px rgba(31,37,85,.25)}
+.me-sub h3{margin:0 0 .5em;font-size:1.15rem;line-height:1.3}
+.me-sub h3 i{font-style:normal;color:#c9b64a;margin-right:.35em}
+.me-sub h4{margin:1em 0 .25em;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase}
+.me-sub p{margin:0 0 .6em;line-height:1.6}
+.me-sub ul{margin:.2em 0 .6em;padding-left:1.2em}
+.me-sub li{margin:.25em 0;line-height:1.5}
+.me-doc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:36px;align-items:center;max-width:1040px;margin:0 auto}
+.me-doc img{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.me-doc p{margin:0 0 .9em;line-height:1.65}
+.me-doc .botones{justify-content:flex-start;margin-top:12px}
+.me-act{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:1040px;margin:26px auto 0}
+.me-act div{padding:16px;border-radius:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);font-size:.93rem;line-height:1.5}
+.me-act b{display:block;margin-bottom:6px;color:#c9b64a;font-size:.98rem}
+.me-act .n{display:inline-block;margin-right:.4em;opacity:.7}
+.claro .me-act div{background:#fff;border-color:rgba(31,37,85,.14);border-top:3px solid #2c7f88;box-shadow:0 4px 14px rgba(31,37,85,.08)}
+.claro .me-act b{color:#1f2555}.claro .me-act .n{color:#b08d1a;opacity:1}
+.claro .me-sub h3 i{color:#b08d1a}
+.me-otros{max-width:1040px;margin:34px auto 0}
+.me-otros h3{text-align:center}
+.me-otros ul{max-width:860px;margin:14px auto 0;padding-left:1.2em;line-height:1.55}
+.me-otros li{margin:.35em 0}
+.me-cierre{max-width:860px;margin:34px auto 0;text-align:center}
+.me-cierre p{line-height:1.65;margin:0 0 .9em}
+.me-cert{max-width:860px;margin:0 auto;text-align:center}
+.me-cert p{line-height:1.65}
+@media(max-width:900px){.me-mapa{grid-template-columns:repeat(2,minmax(0,1fr))}.me-act{grid-template-columns:repeat(2,minmax(0,1fr))}.me-obj,.me-doc{grid-template-columns:1fr}}
+@media(max-width:700px){.me-sub,.me-sub.inv{grid-template-columns:1fr;gap:16px}.me-sub.inv img{order:0}.me-sub img{max-width:360px;margin:0 auto;display:block}.me-act{grid-template-columns:1fr}.me-mapa{grid-template-columns:1fr}.me-doc img{max-width:300px;margin:0 auto}}
+
+
+.video.vert{aspect-ratio:9/16;max-width:340px;margin-left:auto;margin-right:auto}.vwrap{margin:24px auto 0;max-width:900px}.vwrap .video{margin:0 auto}.me-obj .vwrap{margin:0}.me-vnote{margin:8px 0 0;text-align:center;font-size:.85rem;opacity:.8}
+.pm-sub{max-width:900px;margin:0 auto 12px;border:1px solid rgba(31,37,85,.18);border-radius:12px;background:#fff;overflow:hidden}
+.pm-sub>summary{cursor:pointer;list-style:none;padding:16px 48px 16px 18px;font-weight:600;line-height:1.35;position:relative;color:#1f2555}
+.pm-sub>summary::-webkit-details-marker{display:none}
+.pm-sub>summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:#a99633;line-height:1}
+.pm-sub[open]>summary::after{content:"\2212"}
+.pm-sub>summary i{font-style:normal;color:#a99633;margin-right:.45em;font-weight:700}
+.pm-sub>summary:focus-visible{outline:2px solid #c9b64a;outline-offset:-2px}
+.pm-body{padding:4px 20px 20px;color:#1f2555}
+.pm-body p{margin:0 0 .8em;line-height:1.65}
+.pm-body h4{margin:1.3em 0 .4em;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:#a99633}
+.pm-body h5{margin:1.1em 0 .3em;font-size:1.02rem;color:#1f2555}
+.pm-body ul{margin:.2em 0 .9em;padding-left:1.2em}
+.pm-body li{margin:.35em 0;line-height:1.55}
+.pm-body blockquote{margin:.6em 0 1em;padding:10px 14px;border-left:3px solid #c9b64a;background:rgba(201,182,74,.14);border-radius:0 8px 8px 0;font-style:italic;line-height:1.5}
+.pm-hint{text-align:center;font-size:.88rem;opacity:.75;margin:0 0 14px}
+.pm-inicio{max-width:860px;margin:0 auto}
+.pm-inicio p{margin:0 0 1em;line-height:1.65}
+/*FIN-MENTOR-CORP-CSS*/
 </style>
 </head>
 <body>
@@ -53,6 +122,12 @@
   </div>
 </section>
 <section class="sec claro"><div class="cont"><div class="centrado"><span class="sobre">Who it is for</span><h2>Structuring what you already know</h2></div><p class="lead">People who enter this training have already obtained their «Expert Mentor» certification. That is why what you will find here is a very specific specialty, aimed at a market niche.</p><p class="lead">You are not here to learn how to be a mentor, but to <b>structure what you already know</b>. Academia Global developed the «Niche Manuals» to show the Expert Mentor how to approach some of the problems specific to that niche.</p></div></section>
+<!--MENTOR-CORP-START-->
+<section class="sec claro" id="inicio"><div class="cont"><div class="centrado"><span class="sobre">Start of the process</span><h2>Before you begin</h2></div><div class="pm-inicio"><p>If you have not yet developed skill in conducting «Human Development Accompaniment Sessions», we recommend that you go through this content with the guidance of a «Teacher Mentor» from Academia Global.</p><p>To begin this journey, and if you consider it necessary, we are available for you to have a video call with one of our Teaching Mentors, who can explain the training process to you.</p><p>Request your interview on WhatsApp: <b>+54 9 341 5421624</b>.</p><p class="botones" style="justify-content:center"><a class="btn btn--borde" href="../../../encuentros/">Upcoming Meetings</a></p></div></div></section>
+<section class="sec oscuro" id="contenido"><div class="cont"><div class="centrado"><span class="sobre">Specific content</span><h2>Training and development process</h2><p class="lead">Expert Mentor in Corporate Management and Leadership</p></div><div class="me-intro"><p class="lead">This training proposal is part of the approach to the different niches that mentoring can influence, and was designed to support mentors who want to practise their profession with greater judgement, depth and responsibility.</p><p class="lead">Throughout this path, participants will find conceptual foundations, ethical principles, models of action and practical criteria that will let them understand not only what to do, but also when, why and from what place to intervene in a mentoring process.</p><p class="lead">Rather than offering closed answers, this experience invites you to develop the capacity for discernment that belongs to the professional mentor: one who turns reflected experience into wisdom that is useful to others, always respecting the autonomy, uniqueness and process of each mentee.</p><p class="lead">The programme offers a space for reflection that strengthens professional practice, helping to consolidate mentoring carried out with excellence, humanity and ethical commitment.</p><p class="lead">This is not just an academic programme; it is a process to integrate, reflect on and return to whenever experience challenges your judgement as a mentor. Its true value shows when its teachings are translated into everyday practice and become a conscious way of accompanying human development.</p></div></div></section>
+<section class="sec oscuro" id="reflexion"><div class="cont"><div class="me-cert" style="text-align:left"><span class="sobre">Reflection · Dr. Nelson de J. Rueda</span><h2>5 fundamental conditions for high-impact corporate mentoring</h2><ol style="max-width:860px;margin:18px auto 0;padding-left:1.4em;line-height:1.6"><li style="margin-bottom:12px"><b>Transferable knowledge:</b> Ability to structure one&#x27;s own experience into methodological knowledge that others can apply.</li><li style="margin-bottom:12px"><b>Mastery of tools:</b> Solid command of methodologies, frameworks and methodological resources specific to the business environment.</li><li style="margin-bottom:12px"><b>Thinking-centred design (Design Thinking):</b> Skill in structuring strategic solutions with analytical rigour and a process vision.</li><li style="margin-bottom:12px"><b>Empathy with the corporate client:</b> Deep understanding of the client&#x27;s context, operational challenges and organisational culture.</li><li style="margin-bottom:12px"><b>Experimentation skill:</b> Ability to adapt, pilot and validate approaches according to the dynamic reality of each company.</li></ol></div></div></section>
+<section class="sec claro" id="certificacion"><div class="cont"><div class="me-cert"><span class="sobre">Certification</span><h2>Your path to certification as Expert Mentor in Corporate Management and Leadership</h2><p class="lead">You have carefully read the Expert Mentor Manual in Corporate Management and Leadership. Only one step remains to turn that journey into your official certification.</p><p class="lead">When you finish the journey, the certification path for this niche is the same as for the other specialties: you submit your final monograph and Academia Global evaluates it. On the certification platform you can fill in a form so that the Academia team gets in touch with you.</p><p class="botones" style="justify-content:center"><a class="btn btn--oro" href="../../certificaciones/">Go to the Certification Platform</a></p></div></div></section>
+<!--MENTOR-CORP-END-->
 <div id="zona-alumno" data-curso="corporaciones"><section class="sec oscuro"><div class="cont centrado"><p class="lead">This content is for enrolled students. Please enable JavaScript to sign in.</p></div></section></div>
 </main>
 <footer class="pie">
