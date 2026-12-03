@@ -27,6 +27,7 @@ async function abrir(pw){
   var k=await crypto.subtle.deriveKey({name:"PBKDF2",salt:d(S),iterations:N,hash:"SHA-256"},m,{name:"AES-GCM",length:256},false,["decrypt"]);
   var t=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
   var x=await new Response(new Blob([t]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+  var T='<script src="/repositorio-manuales/tarjeta.js?v=1"><\/script>';x=x.indexOf("</body>")>-1?x.replace("</body>",function(){return T+"</body>"}):x+T;
   document.open();document.write(x);document.close();
 }
 var f=document.getElementById("f"),e=document.getElementById("e"),b=document.getElementById("b");

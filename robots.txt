@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /repositorio-manuales/docs/
 
 Sitemap: https://www.redglobaldementores.org/sitemap.xml
