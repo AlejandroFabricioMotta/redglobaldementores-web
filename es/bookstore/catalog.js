@@ -3,6 +3,17 @@
    autor:null = pendiente. tags de tema = provisorios. ventas = 0 hasta conectar Stripe. */
 window.BOOKSTORE_CATALOG = [
  {
+  "titulo": "En el juego de la existencia",
+  "precio": 5,
+  "oferta": null,
+  "idioma": "es",
+  "confirmado": false,
+  "tags": [],
+  "autor": "Nelson de J. Rueda",
+  "id": "en-el-juego-de-la-existencia",
+  "portada": "../img/editorial/bk-en-el-juego-de-la-existencia.webp"
+ },
+ {
   "titulo": "Humanización en los servicios asistenciales en salud",
   "precio": 5,
   "oferta": null,
@@ -12,18 +23,6 @@ window.BOOKSTORE_CATALOG = [
   "autor": "Nelson de J. Rueda",
   "id": "humanizacion-en-los-servicios-asistenciales-en-salud",
   "portada": "../img/editorial/bk-humanizacion-en-los-servicios-asistenciales-en-salud.webp"
- },
- {
-  "titulo": "El Gran Misterio de la Vida",
-  "precio": 5,
-  "oferta": null,
-  "idioma": "es",
-  "confirmado": false,
-  "tags": [],
-  "autor": "Nelson de J. Rueda",
-  "id": "el-gran-misterio-de-la-vida",
-  "ventas": 0,
-  "portada": "../img/editorial/bk-el-gran-misterio-de-la-vida-v2.webp"
  },
  {
   "titulo": "Pensamientos y Reflexiones para la Vida Plena",
@@ -38,6 +37,18 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-pensamientos-y-reflexiones-para-la-vida-plena.webp"
  },
  {
+  "titulo": "El Gran Misterio de la Vida",
+  "precio": 5,
+  "oferta": null,
+  "idioma": "es",
+  "confirmado": false,
+  "tags": [],
+  "autor": "Nelson de J. Rueda",
+  "id": "el-gran-misterio-de-la-vida",
+  "ventas": 0,
+  "portada": "../img/editorial/bk-el-gran-misterio-de-la-vida-v2.webp"
+ },
+ {
   "titulo": "En Pareja, Un viaje hacia la individualidad.",
   "precio": 5,
   "oferta": null,
@@ -48,18 +59,6 @@ window.BOOKSTORE_CATALOG = [
   "id": "en-pareja-un-viaje-hacia-la-individualidad",
   "ventas": 0,
   "portada": "../img/editorial/bk-en-pareja-un-viaje-hacia-la-individualidad-v2.webp"
- },
- {
-  "titulo": "La consciencia que integra",
-  "precio": 5,
-  "oferta": null,
-  "idioma": "es",
-  "confirmado": false,
-  "tags": [],
-  "autor": "Nelson de J. Rueda",
-  "id": "la-consciencia-que-integra",
-  "ventas": 0,
-  "portada": "../img/editorial/bk-la-consciencia-que-integra.webp"
  },
  {
   "titulo": "Resumen Cierre Simposio de Mentoria 2026",
@@ -104,16 +103,16 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-guia-essencial-para-a-mentoria.webp"
  },
  {
-  "titulo": "La conciencia que transforma. De comprender la vida a aprender a vivirla",
+  "titulo": "La consciencia que integra",
   "precio": 5,
   "oferta": null,
   "idioma": "es",
-  "confirmado": true,
+  "confirmado": false,
   "tags": [],
   "autor": "Nelson de J. Rueda",
-  "id": "la-conciencia-que-transforma-de-comprender-la-vida-a-aprende",
+  "id": "la-consciencia-que-integra",
   "ventas": 0,
-  "portada": "../img/editorial/bk-la-conciencia-que-transforma-de-comprender-la-vida-a-aprende.webp"
+  "portada": "../img/editorial/bk-la-consciencia-que-integra.webp"
  },
  {
   "titulo": "Manual del Mentor Experto en Educación Continua",
@@ -242,16 +241,16 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-areas-de-especializacion-en-mentoria.webp"
  },
  {
-  "titulo": "Coaching Transicional Trascendente",
+  "titulo": "La conciencia que transforma. De comprender la vida a aprender a vivirla",
   "precio": 5,
   "oferta": null,
   "idioma": "es",
-  "confirmado": false,
+  "confirmado": true,
   "tags": [],
   "autor": "Nelson de J. Rueda",
-  "id": "coaching-transicional-trascendente",
+  "id": "la-conciencia-que-transforma-de-comprender-la-vida-a-aprende",
   "ventas": 0,
-  "portada": "../img/editorial/bk-coaching-transicional-trascendente-v2.webp"
+  "portada": "../img/editorial/bk-la-conciencia-que-transforma-de-comprender-la-vida-a-aprende.webp"
  },
  {
   "titulo": "El Talento que Trasciende",
@@ -996,6 +995,18 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-el-origen-de-la-mentoria.webp"
  },
  {
+  "titulo": "Coaching Transicional Trascendente",
+  "precio": 5,
+  "oferta": null,
+  "idioma": "es",
+  "confirmado": false,
+  "tags": [],
+  "autor": "Nelson de J. Rueda",
+  "id": "coaching-transicional-trascendente",
+  "ventas": 0,
+  "portada": "../img/editorial/bk-coaching-transicional-trascendente-v2.webp"
+ },
+ {
   "titulo": "Neuroliderazgo Habitable",
   "precio": 5,
   "oferta": null,
@@ -1031,18 +1042,6 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-mentoria-habitable.webp"
  },
  {
-  "titulo": "Gobernar Éticamente el Poder",
-  "precio": 5,
-  "oferta": null,
-  "idioma": "es",
-  "confirmado": true,
-  "tags": [],
-  "autor": "Nelson de J. Rueda",
-  "id": "gobernar-eticamente-el-poder",
-  "ventas": 0,
-  "portada": "../img/editorial/bk-gobernar-eticamente-el-poder.webp"
- },
- {
   "titulo": "Cuando las Culturas se Encuentran",
   "precio": 5,
   "oferta": null,
@@ -1057,6 +1056,18 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-cuando-las-culturas-se-encuentran.webp"
  },
  {
+  "titulo": "Gobernar Éticamente el Poder",
+  "precio": 5,
+  "oferta": null,
+  "idioma": "es",
+  "confirmado": true,
+  "tags": [],
+  "autor": "Nelson de J. Rueda",
+  "id": "gobernar-eticamente-el-poder",
+  "ventas": 0,
+  "portada": "../img/editorial/bk-gobernar-eticamente-el-poder.webp"
+ },
+ {
   "titulo": "Conversaciones Habitables",
   "precio": 5,
   "oferta": null,
@@ -1069,20 +1080,6 @@ window.BOOKSTORE_CATALOG = [
   "id": "conversaciones-habitables",
   "ventas": 0,
   "portada": "../img/editorial/bk-conversaciones-habitables-v2.webp"
- },
- {
-  "titulo": "Guía Diferencial en el Arte de Preguntar",
-  "precio": 5,
-  "oferta": null,
-  "idioma": "es",
-  "confirmado": true,
-  "tags": [
-   "Mentores Expertos"
-  ],
-  "autor": "Nelson de J. Rueda",
-  "id": "guia-diferencial-en-el-arte-de-preguntar",
-  "ventas": 0,
-  "portada": "../img/editorial/bk-guia-diferencial-en-el-arte-de-preguntar-v2.webp"
  },
  {
   "titulo": "Renacer Comercial",
@@ -1141,18 +1138,18 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-legado-en-llamas.webp"
  },
  {
-  "titulo": "Organizaciones Habitables",
+  "titulo": "Guía Diferencial en el Arte de Preguntar",
   "precio": 5,
   "oferta": null,
   "idioma": "es",
-  "confirmado": false,
+  "confirmado": true,
   "tags": [
    "Mentores Expertos"
   ],
   "autor": "Nelson de J. Rueda",
-  "id": "organizaciones-habitables",
+  "id": "guia-diferencial-en-el-arte-de-preguntar",
   "ventas": 0,
-  "portada": "../img/editorial/bk-organizaciones-habitables.webp"
+  "portada": "../img/editorial/bk-guia-diferencial-en-el-arte-de-preguntar-v2.webp"
  },
  {
   "titulo": "Emprender después de los 50 años",
@@ -1387,6 +1384,20 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-implementacion-dao-en-la-red-global-de-mentores.webp"
  },
  {
+  "titulo": "Organizaciones Habitables",
+  "precio": 5,
+  "oferta": null,
+  "idioma": "es",
+  "confirmado": false,
+  "tags": [
+   "Mentores Expertos"
+  ],
+  "autor": "Nelson de J. Rueda",
+  "id": "organizaciones-habitables",
+  "ventas": 0,
+  "portada": "../img/editorial/bk-organizaciones-habitables.webp"
+ },
+ {
   "titulo": "Equipos Habitables",
   "precio": 5,
   "oferta": null,
@@ -1453,18 +1464,6 @@ window.BOOKSTORE_CATALOG = [
   "id": "el-inicio-del-viaje",
   "ventas": 0,
   "portada": "../img/editorial/bk-el-inicio-del-viaje-v2.webp"
- },
- {
-  "titulo": "Mapa Evolutivo del Ser",
-  "precio": 5,
-  "oferta": null,
-  "idioma": "es",
-  "confirmado": false,
-  "tags": [],
-  "autor": "Nelson de J. Rueda",
-  "id": "mapa-evolutivo-del-ser",
-  "ventas": 0,
-  "portada": "../img/editorial/bk-mapa-evolutivo-del-ser-v2.webp"
  },
  {
   "titulo": "El Murmullo del Poder",
@@ -1557,6 +1556,18 @@ window.BOOKSTORE_CATALOG = [
   "autor": "Fernanda Ferreira",
   "id": "a-arquitetura-da-mentoria",
   "portada": "../img/editorial/bk-a-arquitetura-da-mentoria.webp"
+ },
+ {
+  "titulo": "Mapa Evolutivo del Ser",
+  "precio": 5,
+  "oferta": null,
+  "idioma": "es",
+  "confirmado": false,
+  "tags": [],
+  "autor": "Nelson de J. Rueda",
+  "id": "mapa-evolutivo-del-ser",
+  "ventas": 0,
+  "portada": "../img/editorial/bk-mapa-evolutivo-del-ser-v2.webp"
  },
  {
   "titulo": "Escapando del laberinto del ego",
