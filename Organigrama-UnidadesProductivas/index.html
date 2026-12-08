@@ -50,9 +50,9 @@ function ajustarUnidades(){
 function agregarHolding(){
   var yaEsta=Array.prototype.slice.call(document.querySelectorAll("h2")).some(function(h){return /Agentes del Holding/.test(h.textContent)});
   if(yaEsta)return;
-  var H=[["Holding · Agente de IT","Tecnología, automatización, integraciones, respaldos y seguridad de todo el ecosistema."],
-         ["Holding · Agente de Gobernanza, Ética y Legales","Carta Magna, códigos de ética, gobernanza y marco legal de la organización."],
-         ["Holding · Agente de Alianzas y Convenios","Cartas, convenios y cesiones con universidades y organizaciones."]];
+  var H=[["AC · Agente de IT","Tecnología, automatización, integraciones, respaldos y seguridad de todo el ecosistema."],
+         ["AC · Gobernanza, Ética y Legales","Carta Magna, códigos de ética, gobernanza y marco legal de la organización."],
+         ["AC · Agente de Alianzas y Convenios Institucionales","Cartas, convenios y cesiones con universidades y organizaciones."]];
   var ref=Array.prototype.slice.call(document.querySelectorAll("section")).filter(function(x){var h=x.querySelector("h2");return h&&/Qué recurso sirve a qué unidad/.test(h.textContent)})[0];
   var s=document.createElement("section"); s.id="holding-agentes";
   var h2=document.createElement("h2"); h2.textContent="Agentes del Holding";
@@ -67,6 +67,23 @@ function agregarHolding(){
   s.appendChild(h2); s.appendChild(p); s.appendChild(g);
   if(ref)ref.parentNode.insertBefore(s,ref); else (document.querySelector(".wrap")||document.body).appendChild(s);
 }
+
+// Nombres nuevos (8/12/2026): prefijos AC (compartidos del Holding) y U1 a U6 (unidades). Se aplican al abrir la página; no tocan el contenido cifrado.
+function renombrarAgentes(){
+  var M=[["Agente de Alumnos, Accesos y Datos", "AC · Agente de Alumnos, Accesos y Datos"], ["Agente de Catalogación y TAGs", "AC · Agente de Catalogación y TAGs"], ["Agente de Comunicación y Campañas", "AC · Agente de Comunicación y Campañas"], ["Agente de Marketing y Difusión", "AC · Agente de Marketing y Difusión"], ["Agente de Calidad web", "AC · Agente de Desarrollo y Calidad web"], ["Agente de Soporte y Atención", "AC · Agente de Soporte y Atención"], ["Agente de Traducción y Subtítulos", "AC · Agente de Traducción y Subtítulos"], ["Agente de IT", "AC · Agente de IT"], ["Agente de Alianzas y Convenios", "AC · Agente de Alianzas y Convenios Institucionales"], ["Agente de Gobernanza, Ética y Legales", "AC · Gobernanza, Ética y Legales"], ["Gobernanza, Ética y Legales", "AC · Gobernanza, Ética y Legales"], ["Agente Evaluador Académico", "U1 · Agente Evaluador Académico"], ["Agente de Podcast", "U2 · RGMPlus · Agente de Podcast"], ["Agente de Shorts", "U2 · RGMPlus · Agente de Shorts"], ["Agente de Estructura Editorial", "U3 · Agente de Estructura Editorial"], ["Agente de Ventas y Ranking", "U3 · Agente de Ventas y Ranking"], ["Agente de Agenda", "U4 · Agente de Agenda"], ["Agente de Inscripciones", "U4 · Agente de Inscripciones"], ["Agente de Post-evento", "U4 · Agente de Post-evento"], ["Agente de Contenidos de Beneficios", "U5 · Agente de Contenidos de Beneficios"], ["Agente de Directorio", "U6 · Agente de Directorio"], ["Agente de Prospección y Propuestas", "U6 · Agente de Prospección y Propuestas"]], PRE="(?:(?:Compartido|Holding|RGMPlus|Editorial|Encuentros|Activos|Directorio|AC|U[1-6])\\s*\u00b7\\s*)?";
+  var NEG={"Agente de Alianzas y Convenios":"(?!\\s+(?:Institucionales|Acad\u00e9micos))"};
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,L=[];
+  while(n=w.nextNode())L.push(n);
+  L.forEach(function(x){
+    var s=x.nodeValue,o=s;
+    M.forEach(function(p){
+      if(s.indexOf(p[1])>=0)return;
+      var re=new RegExp(PRE+p[0].replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![\\w\u00c0-\u017f])"+(NEG[p[0]]||""),"g");
+      s=s.replace(re,p[1]);
+    });
+    if(s!==o)x.nodeValue=s;
+  });
+}
 function d(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
 var K="rgm_priv";
 async function abrir(pw){
@@ -75,7 +92,7 @@ async function abrir(pw){
   var t=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
   var x=await new Response(new Blob([t]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
   document.open();document.write(x);document.close();
-  [0,300,1500].forEach(function(ms){setTimeout(function(){try{ajustarUnidades()}catch(x){}try{agregarHolding()}catch(x){}},ms)});
+  [0,300,1500].forEach(function(ms){setTimeout(function(){try{ajustarUnidades()}catch(x){}try{agregarHolding()}catch(x){}try{renombrarAgentes()}catch(x){}},ms)});
 }
 var f=document.getElementById("f"),e=document.getElementById("e"),b=document.getElementById("b");
 var g=null;try{g=sessionStorage.getItem(K)}catch(z){}
