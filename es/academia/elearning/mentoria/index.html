@@ -78,7 +78,7 @@
 if(!f.checkValidity()){ok.textContent='Completa los campos obligatorios y acepta el contacto.';return;}
 var d=new FormData(f);var o={access_key:'e11e56d0-c815-4648-836b-f7fee3804f06',subject:'Quiero certificarme: formación gratuita ¿Qué es realmente la mentoría?',from_name:'Academia Global RGM',nombre:d.get('nombre'),apellido:d.get('apellido'),ciudad_pais:d.get('ciudad_pais'),email:d.get('email'),mensaje:d.get('mensaje'),consentimiento:'Sí',botcheck:f.botcheck.checked?'x':''};
 ok.textContent='Enviando…';
-fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o)}).then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();ok.textContent='¡Gracias! Recibimos tu solicitud. Te escribiremos con tu código de descuento.';}else{ok.textContent='No pudimos enviar el formulario. Escríbenos a info@RGMentores.ORG.';}}).catch(function(){ok.textContent='No pudimos enviar el formulario. Escríbenos a info@RGMentores.ORG.';});});})();
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o)}).then(function(r){return r.json()}).then(function(j){if(j.success){f.reset();ok.textContent='¡Gracias! Recibimos tu solicitud. Te escribiremos con tu código de descuento.';}else{ok.textContent='No pudimos enviar el formulario. Escríbenos a info@academiaglobalrgm.com.';}}).catch(function(){ok.textContent='No pudimos enviar el formulario. Escríbenos a info@academiaglobalrgm.com.';});});})();
 </script>
 <div class="botones" style="justify-content:center;margin-top:28px"><a class="btn btn--oro" href="../../certificaciones/">Ver la Plataforma de Certificación</a><a class="btn btn--borde" href="../../../directorio/">Visitar la galería de mentores certificados</a></div>
 <p class="nota" style="text-align:center">Beneficios de estar certificado/a como Professional Mentor o Expert Mentor: figurar en la galería de mentores certificados.</p></div></section>
@@ -92,8 +92,8 @@ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':
     <div class="recs"><a class="rec" href="../../../rgmplus/" target="_blank" rel="noopener"><strong>RGM+</strong><span>Portal de contenidos</span></a><a class="rec" href="../../../editorial/" target="_blank" rel="noopener"><strong>Editorial RGM</strong><span>Guías, manuales y libros</span></a><a class="rec" href="../../../directorio/" target="_blank" rel="noopener"><strong>Directorio RGM</strong><span>Mentores certificados</span></a><a class="rec" href="../../../encuentros/" target="_blank" rel="noopener"><strong>Encuentros</strong><span>Agenda de encuentros</span></a></div>
     <p style="text-align:center"><a class="btn btn--borde" href="../../../">← Volver a Red Global de Mentores</a></p>
     <div class="pie__datos">
-      <p><b>Red Global de Mentores</b><br>info@RGMentores.ORG · WApp +54 9 341 5421624<br>Av. Fuerza Aérea 3104, Rosario, Santa Fe, Argentina</p>
-      <p><b>Holding Mentors LLC</b> (administración legal, contable y financiera)<br>www.HoldingMentors.com · WApp +1 954 658 4206<br>40 SW 13th ST, Suite 102, Miami, Florida (33031), USA</p>
+      <p><b>Red Global de Mentores</b><br>info@redglobaldementores.org · WApp +54 9 341 5421624<br>Academia Global RGM: info@academiaglobalrgm.com<br>Av. Fuerza Aérea 3104, Rosario, Santa Fe, Argentina</p>
+      <p><b>Holding Mentors LLC</b> (administración legal, contable y financiera)<br>www.HoldingMentors.com · info@holdingmentors.com · WApp +1 954 658 4206<br>40 SW 13th ST, Suite 102, Miami, Florida (33031), USA</p>
     </div>
     <p class="pie__c">© 2011 – 2026 Red Global de Mentores · Academia Global RGM. Contenidos creados por mentores, para mentores.</p>
   </div>
