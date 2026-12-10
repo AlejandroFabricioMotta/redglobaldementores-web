@@ -96,13 +96,13 @@
       f.addEventListener("submit",function(e){e.preventDefault();m.className="form__msg";m.textContent="";
       var ok=f.checkValidity();f.querySelectorAll("fieldset[data-req]").forEach(function(g){if(!g.querySelector("input:checked")){ok=false}});
       if(!ok){m.className="form__msg form__msg--err";m.textContent="Completá todos los campos obligatorios y elegí al menos una opción en cada pregunta.";f.reportValidity();return}
-      if(f.access_key.value.indexOf("PEGAR_")===0){m.className="form__msg form__msg--err";m.textContent="El formulario todavía no está activado. Escribinos a info@RGMentores.ORG.";return}
+      if(f.access_key.value.indexOf("PEGAR_")===0){m.className="form__msg form__msg--err";m.textContent="El formulario todavía no está activado. Escribinos a info@academiaglobalrgm.com.";return}
       var d=new FormData(f),b=f.querySelector("button");
       ["Formación realizada en","Certificación deseada"].forEach(function(n){var v=d.getAll(n);d.delete(n);d.append(n,v.join(" | "))});
       b.disabled=true;
       fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Accept":"application/json"},body:d}).then(function(r){return r.json()}).then(function(j){
       if(j.success){f.reset();m.className="form__msg form__msg--ok";m.textContent="¡Gracias! Recibimos tu solicitud. La Academia Global RGM se pondrá en contacto contigo para coordinar la entrevista."}
-      else{m.className="form__msg form__msg--err";m.textContent="No pudimos enviar la solicitud. Intentá nuevamente o escribinos a info@RGMentores.ORG."}}).catch(function(){m.className="form__msg form__msg--err";m.textContent="No pudimos enviar la solicitud. Revisá tu conexión e intentá nuevamente."}).then(function(){b.disabled=false})})})();
+      else{m.className="form__msg form__msg--err";m.textContent="No pudimos enviar la solicitud. Intentá nuevamente o escribinos a info@academiaglobalrgm.com."}}).catch(function(){m.className="form__msg form__msg--err";m.textContent="No pudimos enviar la solicitud. Revisá tu conexión e intentá nuevamente."}).then(function(){b.disabled=false})})})();
       </script></div></section>
 </main>
 <footer class="pie">
@@ -113,8 +113,8 @@
 <div class="recs"><a class="rec" href="../../rgmplus/" rel="noopener" target="_blank"><strong>RGM+</strong><span>Portal de conteúdos</span></a><a class="rec" href="../../editorial/" rel="noopener" target="_blank"><strong>Editorial RGM</strong><span>Guias, manuais e livros</span></a><a class="rec" href="../../diretorio/" rel="noopener" target="_blank"><strong>Diretório RGM</strong><span>Mentores certificados</span></a><a class="rec" href="../../encuentros/" rel="noopener" target="_blank"><strong>Encontros</strong><span>Agenda de encontros</span></a></div>
 <p style="text-align:center"><a class="btn btn--borde" href="../../">← Voltar à Rede Global de Mentores</a></p>
 <div class="pie__datos">
-<p><b>Rede Global de Mentores</b><br/>info@RGMentores.ORG · WApp +54 9 341 5421624<br/>Av. Fuerza Aérea 3104, Rosario, Santa Fe, Argentina</p>
-<p><b>Holding Mentors LLC</b> (administração legal, contabilística e financeira)<br/>www.HoldingMentors.com · WApp +1 954 658 4206<br/>40 SW 13th ST, Suite 102, Miami, Florida (33031), USA</p>
+<p><b>Rede Global de Mentores</b><br/>info@redeglobaldementores.org · WApp +54 9 341 5421624<br/>Academia Global RGM: info@academiaglobalrgm.com<br/>Av. Fuerza Aérea 3104, Rosario, Santa Fe, Argentina</p>
+<p><b>Holding Mentors LLC</b> (administração legal, contabilística e financeira)<br/>www.HoldingMentors.com · info@holdingmentors.com · WApp +1 954 658 4206<br/>40 SW 13th ST, Suite 102, Miami, Florida (33031), USA</p>
 </div>
 <p class="pie__c">© 2011 – 2026 Rede Global de Mentores · Academia Global RGM. Conteúdos criados por mentores, para mentores.</p>
 </div>

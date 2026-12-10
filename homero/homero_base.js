@@ -675,9 +675,9 @@ window.HOMERO_BASE={
     "en": "deliverable|my diploma|my photo|my profile|my details|unsubscribe|(post|publish) (an|my) event"
    },
    "a": {
-    "es": "Para ese trámite, escriba a info@RGMentores.org desde su correo registrado, un correo por solicitud, con el asunto «NOMBRE Y APELLIDO - CIUDAD, PAÍS».",
-    "pt": "Para esse pedido, escreva para info@RGMentores.org a partir do seu e-mail registado, uma mensagem por pedido, com o assunto «NOME E APELIDO - CIDADE, PAÍS».",
-    "en": "For that request, email info@RGMentores.org from your registered address, one message per request, with the subject «FULL NAME - CITY, COUNTRY»."
+    "es": "Para ese trámite, escriba a info@redglobaldementores.org desde su correo registrado, un correo por solicitud, con el asunto «NOMBRE Y APELLIDO - CIUDAD, PAÍS».",
+    "pt": "Para esse pedido, escreva para info@redeglobaldementores.org a partir do seu e-mail registado, uma mensagem por pedido, com o assunto «NOME E APELIDO - CIDADE, PAÍS».",
+    "en": "For that request, email info@globalmentoringnetwork.org from your registered address, one message per request, with the subject «FULL NAME - CITY, COUNTRY»."
    },
    "via": "email"
   }

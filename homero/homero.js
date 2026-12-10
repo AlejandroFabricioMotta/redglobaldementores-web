@@ -115,7 +115,7 @@
       otras: "Ver las preguntas frecuentes", varias: "¿Cuál de estas preguntas desea hacer?",
       nada: "Todavía no tengo esa respuesta. Escríbanos por WhatsApp y una persona le atenderá.",
       prox: "Las respuestas sobre Mentoría, basadas en los manuales de la Academia, llegarán en una próxima etapa. Mientras tanto, puede ver los manuales o escribirnos por WhatsApp.",
-      verMan: "Ver los Manuales", wa: "WhatsApp +54 9 341 5421624", mail: "Escribir a info@RGMentores.org",
+      verMan: "Ver los Manuales", wa: "WhatsApp +54 9 341 5421624", mail: "Escribir a info@redglobaldementores.org",
       pie: "HOMERO no solicita ni guarda datos personales." },
     pt: { sub: "Beta · em teste", abrir: "Abrir o HOMERO, o assistente da RGM (em teste)", cerrar: "Fechar",
       hola: "Olá, sou o HOMERO, o assistente virtual da Rede Global de Mentores. Estou em fase de teste (Beta). Escolha uma pergunta ou escreva a sua.",
@@ -123,7 +123,7 @@
       otras: "Ver as perguntas frequentes", varias: "Qual destas perguntas deseja fazer?",
       nada: "Ainda não tenho essa resposta. Contacte-nos por WhatsApp e uma pessoa irá responder-lhe.",
       prox: "As respostas sobre Mentoria, baseadas nos manuais da Academia, chegarão numa próxima fase. Entretanto, pode ver os manuais ou contactar-nos por WhatsApp.",
-      verMan: "Ver os Manuais", wa: "WhatsApp +54 9 341 5421624", mail: "Escrever para info@RGMentores.org",
+      verMan: "Ver os Manuais", wa: "WhatsApp +54 9 341 5421624", mail: "Escrever para info@redeglobaldementores.org",
       pie: "O HOMERO não pede nem guarda dados pessoais." },
     en: { sub: "Beta · being tested", abrir: "Open HOMERO, the RGM assistant (beta)", cerrar: "Close",
       hola: "Hello, I am HOMERO, the virtual assistant of the Global Mentoring Network. I am being tested (Beta). Choose a question or type your own.",
@@ -131,7 +131,7 @@
       otras: "See the frequent questions", varias: "Which of these questions would you like to ask?",
       nada: "I do not have that answer yet. Please contact us on WhatsApp and a member of our team will help you.",
       prox: "Answers about Mentoring, based on the Academy manuals, will arrive at a later stage. In the meantime, you can view the manuals or contact us on WhatsApp.",
-      verMan: "See the manuals", wa: "WhatsApp +54 9 341 5421624", mail: "Email info@RGMentores.org",
+      verMan: "See the manuals", wa: "WhatsApp +54 9 341 5421624", mail: "Email info@globalmentoringnetwork.org",
       pie: "HOMERO does not ask for or store personal data." }
   };
 
@@ -199,7 +199,7 @@
     }
     function derivar(texto, via) {
       var g = globo(texto, "bot");
-      if (via === "email") enlace(g, TXT[lang].mail, "mailto:info@RGMentores.org"); else enlace(g, TXT[lang].wa, base.whatsapp);
+      if (via === "email") enlace(g, TXT[lang].mail, "mailto:"+({es:"info@redglobaldementores.org",pt:"info@redeglobaldementores.org",en:"info@globalmentoringnetwork.org"})[lang]); else enlace(g, TXT[lang].wa, base.whatsapp);
       volver();
     }
     function pintar() {

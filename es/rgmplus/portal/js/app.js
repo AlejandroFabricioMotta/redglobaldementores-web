@@ -120,7 +120,7 @@
       '<a href="' + AQ[0] + '"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></svg>' + AQ[1] + '</a></div>' : '';
     return '<footer class="foot"><div class="wrap">' + quick + '<h2>' + esc(T.rgmName) + ' · <b>' + T.sitesTitle + '</b></h2><div class="sites">' + sites + '</div>' +
       '<a class="back" href="' + esc(url(C.backUrl)) + '">← ' + esc(T.back) + '</a>' +
-      '<div class="contact"><div><b>' + esc(T.rgmName) + '</b><br>info@RGMentores.ORG · WApp +54 9 341 5421624<br>Av. Fuerza Aérea 3104, Rosario, Santa Fe, Argentina</div>' +
+      '<div class="contact"><div><b>' + esc(T.rgmName) + '</b><br>info@redglobaldementores.org · WApp +54 9 341 5421624<br>Av. Fuerza Aérea 3104, Rosario, Santa Fe, Argentina</div>' +
       '<div><b>Holding Mentors LLC</b> ' + esc(T.hmRole) + '<br>www.HoldingMentors.com · WApp +1 954 658 4206<br>40 SW 13th ST, Suite 102, Miami, Florida (33031), USA</div></div>' +
       '<p class="copy">' + esc(T.copyright) + '</p></div></footer>';
   }
