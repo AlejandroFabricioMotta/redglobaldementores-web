@@ -86,6 +86,41 @@ function renombrarAgentes(){
     if(s!==o)x.nodeValue=s;
   });
 }
+// Apartado «Responsable de cada Agente IA» (16/12/2026): va entre «Agentes del Ecosistema» y «Qué recurso sirve a qué unidad».
+// Se agrega al abrir la página (no toca el contenido cifrado). Es idempotente.
+function agregarResponsables(){
+  if(document.getElementById("responsables-agentes"))return;
+  var ref=Array.prototype.slice.call(document.querySelectorAll("section")).filter(function(x){var h=x.querySelector("h2");return h&&/Qué recurso sirve a qué unidad/.test(h.textContent)})[0];
+  if(!ref)return;
+  var R=[
+    ["Persona 01","Coordinación Académica y de Mentores",["U1 · Agente Evaluador Académico","U6 · Agente de Directorio"]],
+    ["Persona 02","Coordinación de Contenidos y Comunidad",["AC · Agente de Comunicación y Campañas","U3 · Agente de Estructura Editorial","U4 · Agente de Agenda","U4 · Agente de Post-evento","U5 · Agente de Contenidos de Beneficios"]],
+    ["Persona 03","Soporte y Administración",["AC · Agente de Alumnos, Accesos y Datos","AC · Agente de Soporte y Atención","AC · Agente de IT (con apoyo del Joven Tecnológico)","AC · Gobernanza, Ética y Legales","U4 · Agente de Inscripciones"]],
+    ["Persona 04","Comercial",["AC · Agente de Marketing y Difusión","AC · Agente de Alianzas y Convenios Institucionales","U1 · Agente de Alianzas y Convenios Académicos","U3 · Agente de Ventas y Ranking","U6 · Agente de Prospección y Propuestas"]],
+    ["Persona 05","Traductora",["AC · Agente de Traducción y Subtítulos"]],
+    ["Persona 06","Producción y Diseño",["AC · Agente de Catalogación y TAGs","AC · Agente de Desarrollo y Calidad web","U2 · RGMPlus · Agente de Podcast","U2 · RGMPlus · Agente de Shorts"]],
+    ["Presidencia Global","Alejandro Motta",["AC · Agente Director Ejecutivo"]]
+  ];
+  function el(tag,texto){var x=document.createElement(tag);if(texto!==undefined)x.textContent=texto;return x}
+  var s=el("section");s.id="responsables-agentes";
+  s.appendChild(el("h2","Responsable de cada Agente IA"));
+  var p=el("p","Todo Agente IA tiene un responsable: dirige su trabajo, aprueba lo que entrega y responde por sus resultados.");p.className="txt";s.appendChild(p);
+  var w=el("div");w.className="tabla";w.style.marginTop="12px";
+  var t=el("table"),th=el("thead"),tr=el("tr");
+  ["Responsable","Agentes IA a su cargo","Total"].forEach(function(c){tr.appendChild(el("th",c))});
+  th.appendChild(tr);t.appendChild(th);
+  var tb=el("tbody");
+  R.forEach(function(r){
+    var f=el("tr"),a=el("td"),b=el("td"),c=el("td",String(r[2].length));
+    a.appendChild(el("b",r[0]));var n=el("div",r[1]);n.style.fontSize=".92em";a.appendChild(n);
+    r[2].forEach(function(g){b.appendChild(el("div",g))});
+    a.style.verticalAlign=b.style.verticalAlign=c.style.verticalAlign="top";c.className="num";
+    f.appendChild(a);f.appendChild(b);f.appendChild(c);tb.appendChild(f);
+  });
+  t.appendChild(tb);w.appendChild(t);s.appendChild(w);
+  ref.parentNode.insertBefore(s,ref);
+}
+
 function d(s){return Uint8Array.from(atob(s),function(c){return c.charCodeAt(0)})}
 var K="rgm_priv";
 async function abrir(pw){
@@ -94,7 +129,7 @@ async function abrir(pw){
   var t=await crypto.subtle.decrypt({name:"AES-GCM",iv:d(I)},k,d(C));
   var x=await new Response(new Blob([t]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
   document.open();document.write(x);document.close();
-  [0,300,1500].forEach(function(ms){setTimeout(function(){try{ajustarUnidades()}catch(x){}try{agregarHolding()}catch(x){}try{renombrarAgentes()}catch(x){}},ms)});
+  [0,300,1500].forEach(function(ms){setTimeout(function(){try{ajustarUnidades()}catch(x){}try{agregarHolding()}catch(x){}try{renombrarAgentes()}catch(x){}try{agregarResponsables()}catch(x){}},ms)});
 }
 var f=document.getElementById("f"),e=document.getElementById("e"),b=document.getElementById("b");
 var g=null;try{g=sessionStorage.getItem(K)}catch(z){}
