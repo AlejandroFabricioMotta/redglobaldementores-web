@@ -26,7 +26,7 @@
 .c26-tapa .orden{margin:0;color:var(--color-arena);font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-size:clamp(11px,1.4vw,14px)}
 .c26-controles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 0}
 .c26 .boton[disabled]{opacity:.4;cursor:default;transform:none}
-.c26-pasos{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.c26-pasos{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
 .c26-pasos button{width:100%;height:100%;font:inherit;color:var(--color-texto);cursor:pointer;text-align:left;background:rgba(52,62,140,.45);border:1px solid rgba(167,151,56,.5);border-radius:var(--radio);padding:16px 18px}
 .c26-pasos button[aria-current="step"]{border-color:var(--color-arena);box-shadow:0 0 0 2px var(--color-arena) inset;background:var(--color-fondo-2)}
 .c26-pasos button:focus-visible{outline:3px solid var(--color-arena);outline-offset:3px}
@@ -34,6 +34,7 @@
 .c26-pasos strong{display:block;font-size:18px;line-height:1.3;margin:4px 0}
 .c26-pasos span{color:var(--color-texto-2);font-size:14px}
 .c26-escena:fullscreen{aspect-ratio:auto;border:0;border-radius:0}
+@media (max-width:900px){.c26-pasos{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:700px){.c26-pasos{grid-template-columns:1fr}.c26-tapa img{display:none}.c26-tapa .boton{padding:8px 18px}}
 </style>
 </head>
@@ -66,6 +67,7 @@
     <li><button type="button" data-src="nueva-web.m3u8"><small>1.º</small><strong>Nueva Web</strong><span>2 min 17 s</span></button></li>
     <li><button type="button" data-src="gestion-2026.m3u8"><small>2.º</small><strong>Gestión 2026</strong><span>3 min 16 s</span></button></li>
     <li><button type="button" data-src="legado-activo.m3u8"><small>3.º</small><strong>Distinciones Legado Activo</strong><span>1 min 50 s</span></button></li>
+    <li><button type="button" data-src="legado-embajadores.m3u8"><small>4.º</small><strong>Legado Activo · Embajadores</strong><span>1 min 19 s</span></button></li>
   </ol>
 </main>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js"></script>
