@@ -21,6 +21,10 @@
 .c26-escena video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
 .c26-tapa{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.6vw,16px);padding:16px;background:radial-gradient(700px 360px at 50% 0%,rgba(75,91,219,.32),transparent 70%),#1f2555}
 .c26-tapa[hidden]{display:none}
+.c26-gif{position:absolute;inset:0;background:#1f2555}
+.c26-gif[hidden]{display:none}
+.c26-gif img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.c26-gif .boton{position:absolute;left:50%;bottom:clamp(10px,3vw,28px);transform:translateX(-50%)}
 .c26-tapa img{width:clamp(90px,18vw,190px);height:auto}
 .c26-tapa h2{font-size:clamp(20px,3.6vw,38px)}
 .c26-tapa .orden{margin:0;color:var(--color-arena);font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-size:clamp(11px,1.4vw,14px)}
@@ -53,6 +57,10 @@
   <hr class="linea-dorada">
   <div class="c26-escena" id="escena">
     <video id="video" controls playsinline preload="none" controlslist="nofullscreen"></video>
+    <div class="c26-gif" id="gif" hidden>
+      <img src="cierre-2026-bucle.gif" width="1280" height="720" alt="Red Global de Mentores: de 2026 a 2027">
+      <button type="button" class="boton" id="gif-boton">▶ Comenzar</button>
+    </div>
     <div class="c26-tapa" id="tapa">
       <img src="../img/logo-rgm-horizontal.png" width="576" height="220" alt="">
       <p class="orden" id="tapa-orden"></p>
@@ -83,8 +91,20 @@
   var pasos = Array.prototype.slice.call($('pasos').querySelectorAll('button'));
   var actual = 0, hls = null;
 
+  var gif = $('gif');
   function cargar(i) {
-    actual = Math.max(0, Math.min(pasos.length - 1, i));
+    actual = Math.max(-1, Math.min(pasos.length, i));
+    if (actual < 0 || actual >= pasos.length) {
+      video.pause();
+      if (hls) { hls.destroy(); hls = null; }
+      pasos.forEach(function (b) { b.removeAttribute('aria-current'); });
+      tapa.hidden = true; gif.hidden = false;
+      $('gif-boton').textContent = actual < 0 ? '▶ Comenzar' : '↺ Volver a empezar';
+      $('anterior').disabled = actual < 0;
+      $('siguiente').disabled = actual >= pasos.length;
+      return;
+    }
+    gif.hidden = true;
     var src = pasos[actual].getAttribute('data-src');
     var titulo = pasos[actual].querySelector('strong').textContent;
     video.pause();
@@ -100,15 +120,16 @@
     $('tapa-titulo').textContent = titulo;
     $('reproducir').textContent = '▶ Reproducir';
     tapa.hidden = false;
-    $('anterior').disabled = actual === 0;
-    $('siguiente').disabled = actual === pasos.length - 1;
+    $('anterior').disabled = false;
+    $('siguiente').disabled = false;
   }
 
   function reproducir() { tapa.hidden = true; var p = video.play(); if (p) p.catch(function () { tapa.hidden = false; }); }
 
   $('reproducir').addEventListener('click', reproducir);
   video.addEventListener('play', function () { tapa.hidden = true; });
-  video.addEventListener('ended', function () { if (actual < pasos.length - 1) cargar(actual + 1); });
+  video.addEventListener('ended', function () { cargar(actual + 1); });
+  $('gif-boton').addEventListener('click', function () { if (actual < 0) { cargar(0); reproducir(); } else cargar(-1); });
   $('anterior').addEventListener('click', function () { cargar(actual - 1); });
   $('siguiente').addEventListener('click', function () { cargar(actual + 1); });
   pasos.forEach(function (b, n) { b.addEventListener('click', function () { cargar(n); escena.scrollIntoView({ block: 'center' }); }); });
@@ -138,7 +159,7 @@
     else { quiere = false; mus.pause(); etiqueta(); }
   });
   document.addEventListener('pointerdown', function (e) {
-    if (pedida || e.target === mbtn || (e.target.closest && e.target.closest('#escena'))) return;
+    if (pedida || e.target === mbtn || (e.target.closest && e.target.closest('#escena') && gif.hidden)) return;
     pedida = true; sonar();
   }, { once: false });
   video.addEventListener('play', function () { mus.pause(); etiqueta(); });
@@ -146,7 +167,7 @@
   video.addEventListener('ended', function () { setTimeout(sonar, 50); });
   mus.addEventListener('play', etiqueta); mus.addEventListener('pause', etiqueta);
   etiqueta();
-  cargar(0);
+  cargar(-1);
 })();
 </script>
 </body>
