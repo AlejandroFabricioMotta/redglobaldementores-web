@@ -26,7 +26,7 @@
 .c26-tapa .orden{margin:0;color:var(--color-arena);font-weight:600;letter-spacing:.24em;text-transform:uppercase;font-size:clamp(11px,1.4vw,14px)}
 .c26-controles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 0}
 .c26 .boton[disabled]{opacity:.4;cursor:default;transform:none}
-.c26-pasos{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
+.c26-pasos{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(5,1fr)}
 .c26-pasos button{width:100%;height:100%;font:inherit;color:var(--color-texto);cursor:pointer;text-align:left;background:rgba(52,62,140,.45);border:1px solid rgba(167,151,56,.5);border-radius:var(--radio);padding:16px 18px}
 .c26-pasos button[aria-current="step"]{border-color:var(--color-arena);box-shadow:0 0 0 2px var(--color-arena) inset;background:var(--color-fondo-2)}
 .c26-pasos button:focus-visible{outline:3px solid var(--color-arena);outline-offset:3px}
@@ -36,6 +36,8 @@
 .c26-escena:fullscreen{aspect-ratio:auto;border:0;border-radius:0}
 @media (max-width:900px){.c26-pasos{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:700px){.c26-pasos{grid-template-columns:1fr}.c26-tapa img{display:none}.c26-tapa .boton{padding:8px 18px}}
+.c26-musica{position:fixed;right:16px;bottom:16px;z-index:20;font:inherit;font-size:15px;color:var(--color-texto);background:rgba(28,32,80,.92);border:1px solid var(--color-arena);border-radius:999px;padding:10px 18px;cursor:pointer}
+.c26-musica:focus-visible{outline:3px solid var(--color-arena);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -66,10 +68,13 @@
   <ol class="c26-pasos" id="pasos">
     <li><button type="button" data-src="nueva-web.m3u8"><small>1.º</small><strong>Nueva Web</strong><span>2 min 17 s</span></button></li>
     <li><button type="button" data-src="gestion-2026.m3u8"><small>2.º</small><strong>Gestión 2026</strong><span>3 min 16 s</span></button></li>
-    <li><button type="button" data-src="legado-activo.m3u8"><small>3.º</small><strong>Distinciones Legado Activo</strong><span>1 min 50 s</span></button></li>
-    <li><button type="button" data-src="legado-embajadores.m3u8"><small>4.º</small><strong>Legado Activo · Embajadores</strong><span>1 min 19 s</span></button></li>
+    <li><button type="button" data-src="legado-emerito.m3u8"><small>3.º</small><strong>Mentor Emérito</strong><span>1 min 9 s</span></button></li>
+    <li><button type="button" data-src="legado-activo.m3u8"><small>4.º</small><strong>Distinciones Legado Activo</strong><span>1 min 50 s</span></button></li>
+    <li><button type="button" data-src="legado-embajadores.m3u8"><small>5.º</small><strong>Legado Activo · Embajadores</strong><span>1 min 19 s</span></button></li>
   </ol>
 </main>
+<audio id="musica" src="musica.mp3" loop preload="none"></audio>
+<button type="button" class="c26-musica" id="musica-btn" aria-pressed="false">♪ Música: activar</button>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.20/dist/hls.min.js"></script>
 <script>
 (function () {
@@ -118,6 +123,29 @@
     else if (e.key === 'PageUp') { e.preventDefault(); cargar(actual - 1); }
     else if (e.key === 'f' || e.key === 'F') $('pantalla').click();
   });
+  /* Música de fondo: solo suena fuera de los videos (que ya traen la misma música). */
+  var mus = $('musica'), mbtn = $('musica-btn'), quiere = true, pedida = false;
+  mus.volume = 0.35;
+  function etiqueta() {
+    var suena = !mus.paused;
+    mbtn.textContent = suena ? '♪ Música: silenciar' : '♪ Música: activar';
+    mbtn.setAttribute('aria-pressed', suena ? 'true' : 'false');
+  }
+  function sonar() { if (!quiere || !video.paused) return; var p = mus.play(); if (p) p.then(etiqueta, etiqueta); }
+  mbtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    if (mus.paused) { quiere = true; pedida = true; mus.play().then(etiqueta, etiqueta); }
+    else { quiere = false; mus.pause(); etiqueta(); }
+  });
+  document.addEventListener('pointerdown', function (e) {
+    if (pedida || e.target === mbtn || (e.target.closest && e.target.closest('#escena'))) return;
+    pedida = true; sonar();
+  }, { once: false });
+  video.addEventListener('play', function () { mus.pause(); etiqueta(); });
+  video.addEventListener('pause', function () { if (!video.ended) sonar(); });
+  video.addEventListener('ended', function () { setTimeout(sonar, 50); });
+  mus.addEventListener('play', etiqueta); mus.addEventListener('pause', etiqueta);
+  etiqueta();
   cargar(0);
 })();
 </script>
