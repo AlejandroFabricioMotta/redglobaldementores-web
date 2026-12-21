@@ -30,3 +30,60 @@
   .acts, .tres { grid-template-columns: 1fr; }
   .trayectoria { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ===== Congreso 2027 · v2 (V Congreso Barcelona: actividades, tarifas, inscripción) ===== */
+.presentacion .dosc{align-items:center}
+.tres--org{margin-top:2.4rem}
+.tres--org .tarjeta{background:rgba(255,255,255,.05);border:1px solid var(--linea);border-radius:16px;padding:28px 26px}
+.tres--org .tarjeta h3{font-size:1.05rem;margin:0 0 .3rem}
+.tres--org .tarjeta p{margin:0;color:var(--texto-suave);font-size:.95rem}
+.tres--org .k{display:block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--oro-claro);font-weight:600;margin-bottom:.4rem}
+.act--clave{border-color:var(--oro);background:rgba(210,177,63,.09)}
+.act__gm{color:var(--oro-claro);font-weight:600;font-size:.9rem;margin-bottom:.8rem}
+.horario{list-style:none;margin:.8rem 0 0;padding:0}
+.horario li{display:grid;grid-template-columns:5.8em 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--linea);font-size:.95rem;line-height:1.5}
+.horario b{color:#fff;font-weight:600;white-space:nowrap}
+.act__cuerpo .act__nota{margin:1rem 0 0;font-size:.88rem;color:var(--oro-claro)}
+.prov{margin-top:1.6rem;font-size:.9rem;color:var(--texto-suave)}
+.tix{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tk{background:rgba(255,255,255,.05);border:1px solid var(--linea);border-radius:16px;padding:28px 26px;display:flex;flex-direction:column}
+.tk--full{border-color:var(--oro);background:rgba(210,177,63,.09)}
+.tk ul{list-style:none;padding:0;margin:.4rem 0 1.2rem;flex:1;font-size:.95rem;color:var(--texto-suave)}
+.tk li{padding:4px 0 4px 22px;position:relative}
+.tk li::before{content:"";position:absolute;left:2px;top:.8em;width:9px;height:9px;border:3px solid var(--oro);border-radius:50%}
+.tier{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:baseline;padding:13px 0;border-top:1px solid var(--linea)}
+.tier .n{font-weight:600;color:#fff}
+.tier .u{display:block;font-size:.82rem;color:var(--texto-suave);font-weight:400}
+.tier .p{font-weight:800;font-size:1.7rem;color:#fff;white-space:nowrap}
+.tier.ahora .p{color:var(--oro-claro)}
+.tier.ahora .n::after{content:attr(data-ahora);margin-left:8px;font-size:.7rem;font-weight:700;color:#14100A;background:var(--oro);padding:2px 9px;border-radius:999px;vertical-align:2px}
+.tk .boton{margin-top:1rem}
+.nota{margin-top:1.6rem;font-size:.92rem;color:var(--texto-suave)}
+.reg{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.reg-pasos{list-style:none;margin:1.6rem 0 0;padding:0;border-top:1px solid var(--linea)}
+.reg-pasos li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--linea)}
+.reg-pasos b{font-weight:800;font-size:1.6rem;color:var(--oro-claro);line-height:1}
+.reg-pasos strong{color:#fff;display:block}
+.reg form,.hecho{background:var(--azul-oscuro);border:1px solid var(--linea);border-radius:18px;padding:34px 30px}
+.reg form{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.reg .f{display:grid;gap:6px}.reg .f.w{grid-column:1/-1}
+.reg label,.reg legend{font-size:.95rem;font-weight:500;color:#fff}
+.reg input:not([type=radio]):not([type=checkbox]),.reg select{font:1rem var(--fuente);color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:11px 14px;min-height:48px;width:100%}
+.reg select option{color:#3A0B22}
+.reg fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px 24px}
+.reg legend{width:100%;margin-bottom:6px;padding:0}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400!important;color:var(--texto)!important;font-size:.95rem!important}
+.chk input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--oro);flex:none}
+.sum{grid-column:1/-1;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--linea);padding-top:16px}
+.sum .p{font-weight:800;font-size:1.9rem;color:var(--oro-claro)}
+.err{grid-column:1/-1;color:#ffd7c2;font-size:.9rem;margin:0}
+.hecho__pago{margin-top:2rem;padding-top:1.6rem;border-top:1px solid var(--linea)}
+.inv{display:grid;grid-template-columns:auto 1fr;gap:0 18px;margin:16px 0 0;font-size:.95rem}
+.inv dt,.inv dd{margin:0;padding:9px 0;border-top:1px solid var(--linea)}
+.inv dd{text-align:end;color:#fff;font-weight:500}
+.inv .tot{font-weight:700;color:#fff}.inv dd.tot{font-size:1.7rem;font-weight:800;color:var(--oro-claro)}
+.pend{margin-top:1rem;font-size:.9rem;color:var(--oro-claro);font-style:italic}
+.trayectoria li.noreal{opacity:.7;border-style:dashed}
+.reg input:focus-visible,.reg select:focus-visible{outline:3px solid var(--oro-claro);outline-offset:3px}
+@media(max-width:960px){.tix{grid-template-columns:1fr}.reg{grid-template-columns:1fr;gap:34px}.tres--org{grid-template-columns:1fr}}
+@media(max-width:560px){.reg form{grid-template-columns:1fr}.reg form,.hecho{padding:26px 20px}}
