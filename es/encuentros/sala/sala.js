@@ -56,8 +56,6 @@
       var z = zoom[ev.id];
       if (z && ab) {
         var d = el('div', 'sala-zoom');
-        if (z.id) d.appendChild(el('p', '', T.id + ': ' + z.id));
-        if (z.codigo) d.appendChild(el('p', '', T.cod + ': ' + z.codigo));
         var a = el('a', '', T.abrir); a.href = z.url; a.rel = 'noopener noreferrer'; d.appendChild(a); c.appendChild(d);
       }
     }
