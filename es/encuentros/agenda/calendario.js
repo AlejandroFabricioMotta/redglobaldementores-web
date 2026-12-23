@@ -21,6 +21,27 @@ const corto=t=>t
  .replace('Reunião de Fim de Ano da Rede Global de Mentores – Encerramento 2026','Reunião de Fim de Ano · Encerramento 2026')
  .replace('Global Mentoring Network Year-End Meeting – 2026 Close','Year-End Meeting · 2026 Close');
 const $=id=>document.getElementById(id);
+/* Banderas en forma de botón y hora de Portugal */
+const SVG={
+ PT:'<circle r="30" cx="12" cy="12" fill="#D8231F"/><rect width="10" height="24" fill="#046A38"/><circle cx="10" cy="12" r="4.6" fill="#FFD100"/><path d="M7.8 9.6h4.4v2.9a2.2 2.2 0 0 1-4.4 0z" fill="#D8231F" stroke="#fff" stroke-width=".9"/>',
+ ES:'<rect width="24" height="24" fill="#AA151B"/><rect y="6" width="24" height="12" fill="#F1BF00"/>'};
+const PAIS={PT:'Portugal',ES:LANG==='es'?'España':LANG==='pt'?'Espanha':'Spain'};
+const paises=t=>/Português/.test(t)?['PT']:/EXPERT MENTOR/.test(t)?['PT','ES']:/TEACHER MENTOR/.test(t)?['ES']:/liderazgo femenino|liderança feminina|women's leadership/.test(t)?['PT','ES']:[];
+function banderas(t){
+  const l=paises(t); if(!l.length)return null;
+  const s=h('span',{class:'banderas'});
+  s.innerHTML=l.map(c=>'<svg class="bandera" viewBox="0 0 24 24" role="img" aria-label="'+PAIS[c]+'"><title>'+PAIS[c]+'</title>'+SVG[c]+'</svg>').join('');
+  return s;
+}
+const enPortugal=t=>/Português/.test(t);
+const horaPT=d=>new Intl.DateTimeFormat(S.loc,{timeZone:'Europe/Lisbon',hour:'2-digit',minute:'2-digit',hour12:false}).format(d)+' '+S.tz.replace('Argentina','Portugal');
+const base=tarjeta;
+tarjeta=ev=>{
+  const el=base(ev),d=new Date(ev.inicio),b=banderas(ev.titulo);
+  if(b)el.querySelector('h3').append(b);
+  if(enPortugal(ev.titulo))el.querySelectorAll('.ag-cuando,.ag-conf p,.ag-tile .h').forEach(n=>{n.textContent=n.textContent.replace(fH.format(d)+' '+S.tz,horaPT(d))});
+  return el;
+};
 function vista(cal){
   $('calendario').hidden=!cal;$('vistaLista').hidden=cal;
   $('v-cal').setAttribute('aria-pressed',cal);$('v-lista').setAttribute('aria-pressed',!cal);
@@ -33,7 +54,7 @@ function carta(e,ahora){
   const d=new Date(e.inicio);
   if(e.url)return h('a',{class:'cal-card central',href:e.url},h('span',{class:'cal-dia'},e.dia),h('span',{class:'cal-sem'},T.central),h('span',{class:'cal-tit'},e.titulo),h('span',{class:'cal-hora'},e.fecha));
   const pas=d.getTime()+2*3600e3<=ahora,color=TIPOS.find(t=>t[2].test(e.titulo))[1];
-  const k=[h('span',{class:'cal-dia'},fD.format(d)),h('span',{class:'cal-sem'},fWd.format(d)),h('span',{class:'cal-tit'},corto(e.titulo)),h('span',{class:'cal-hora'},pas?T.hecho:fH.format(d)+' '+S.tz)];
+  const k=[h('span',{class:'cal-dia'},fD.format(d)),h('span',{class:'cal-sem'},fWd.format(d)),h('span',{class:'cal-tit'},corto(e.titulo)),h('span',{class:'cal-hora'},pas?T.hecho:enPortugal(e.titulo)?horaPT(d):fH.format(d)+' '+S.tz),banderas(e.titulo)];
   return pas?h('div',{class:'cal-card pasado',style:'--c:'+color},...k):h('button',{type:'button',class:'cal-card',style:'--c:'+color,onclick:()=>verEvento(e.id)},...k);
 }
 function calendario(){
@@ -56,4 +77,5 @@ function calendario(){
 $('v-cal').addEventListener('click',()=>vista(true));
 $('v-lista').addEventListener('click',()=>vista(false));
 calendario();
+render();
 })();

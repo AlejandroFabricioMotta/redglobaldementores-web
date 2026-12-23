@@ -93,3 +93,9 @@ a.cal-card.central:hover{background:var(--oro-claro)}
 .cal-card.vacio .cal-dia{font-size:1.4rem;color:var(--texto-suave)}
 .ag-evento{scroll-margin-top:100px}
 @media(max-width:620px){.ag-vistas{display:flex}.ag-vistas button{flex:1}.cal-fila{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cal-card{min-height:200px;padding:12px}.cal-tit{font-size:.78rem}.cal-card.vacio .cal-dia{font-size:1.05rem}}
+.banderas{display:inline-flex;gap:6px;vertical-align:middle}
+.ag-cuerpo h3 .banderas{margin-left:10px}
+.bandera{width:28px;height:28px;border-radius:50%;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.4);overflow:hidden;flex:none}
+.cal-card{position:relative}
+.cal-card .banderas{position:absolute;top:12px;right:10px;gap:4px}
+@media(max-width:620px){.cal-card .bandera{width:24px;height:24px}}
