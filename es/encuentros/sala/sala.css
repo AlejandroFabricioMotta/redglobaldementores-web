@@ -1,0 +1,18 @@
+.sala{width:min(100% - 32px,640px);margin:0 auto;padding:32px 0 56px}
+.sala h1{font-size:clamp(1.9rem,6vw,2.6rem)}
+.sala-caja{background:var(--azul-2);border:1px solid var(--linea);border-radius:var(--radio);padding:22px;margin:0 0 18px;overflow-wrap:anywhere}
+.sala-caja h2{font-size:1.35rem;margin:.2em 0 .5em}
+.sala-caja p{margin:0 0 .6em}
+.sala-estado{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--oro);border-radius:999px;padding:3px 12px;color:var(--oro-claro)}
+.sala-estado.vivo{background:var(--oro);color:#14100A}
+.sala .boton{justify-content:center;width:100%;margin-top:6px;font-size:1rem}
+.sala .boton::after{content:none}
+.sala .boton[disabled]{opacity:.45;cursor:not-allowed}
+.sala label{display:block;margin:0 0 12px;font-weight:500}
+.sala input[type=text],.sala input[type=email]{display:block;width:100%;margin-top:4px;padding:12px;font:inherit;font-size:16px;border-radius:8px;border:1px solid rgba(255,255,255,.4);background:#fff;color:#1b1b1b}
+.sala-trampa{position:absolute;left:-9999px}
+.sala-aviso{border-left:4px solid var(--oro);background:rgba(210,177,63,.14);padding:12px 14px;border-radius:6px}
+.sala-aviso:empty{display:none}
+.sala-datos{font-size:.85rem;color:var(--texto-suave)}
+.sala-zoom{margin-top:12px}
+.sala-link{background:none;border:0;padding:0;color:var(--oro-claro);text-decoration:underline;cursor:pointer;font:inherit}

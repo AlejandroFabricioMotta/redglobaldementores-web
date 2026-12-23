@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Sala de Encuentros | Encuentros RGM</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../encuentros.css">
+<link rel="stylesheet" href="sala.css">
+</head>
+<body>
+<header class="menu"><div class="contenedor menu__interior"><a class="marca" href="../"><img src="../img/logo-encuentros-nuevo.png" width="1597" height="1029" alt="Encuentros RGM"></a><span class="idiomas" aria-label="Idioma"><span class="activo" aria-current="true">ES</span><a href="../../../pt/encuentros/sala/">PT</a><a href="../../../en/encuentros/sala/">EN</a></span></div></header>
+<main class="sala">
+<h1>Sala de Encuentros</h1>
+<p class="sala-aviso" id="aviso" role="alert"></p>
+<div id="encuentros" aria-live="polite"></div>
+<p class="sala-datos" id="quien" hidden></p>
+<section class="sala-caja" id="ingreso" hidden>
+<h2 id="t-tit"></h2><p id="t-sub"></p>
+<form id="frm" novalidate>
+<label><span id="t-nom"></span><input type="text" name="nombre" autocomplete="name" required maxlength="80"></label>
+<label><span id="t-em"></span><input type="email" name="email" autocomplete="email" required maxlength="120"></label>
+<label><span id="t-pais"></span><input type="text" name="pais" autocomplete="country-name" required maxlength="80"></label>
+<div class="sala-trampa" aria-hidden="true"><input type="text" name="botcheck" tabindex="-1" autocomplete="off"></div>
+<button type="submit" class="boton boton--oro" id="pedir"></button>
+<p id="resultado" role="status"></p>
+</form>
+</section>
+<p class="sala-datos" id="uso"></p>
+<p><a id="agenda" href="../agenda/"></a></p>
+</main>
+<script src="sala.js"></script>
+</body>
+</html>
