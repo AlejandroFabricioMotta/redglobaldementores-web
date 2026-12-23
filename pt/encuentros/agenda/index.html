@@ -252,18 +252,25 @@ function flyer(ev,d){
   img.addEventListener('error',()=>img.replaceWith(tile(d)));
   return img;
 }
+function cuandoRef(ev,d){
+  if(!ev.zona||ev.zona===TZ)return cuando(d);
+  return new Intl.DateTimeFormat(S.loc,{timeZone:ev.zona,weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(d)+' ('+ev.pais+')';
+}
+function horaPropia(d){return new Intl.DateTimeFormat(S.loc,{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZoneName:'short'}).format(d)}
 function tarjeta(ev){
   const d=new Date(ev.inicio),ok=ABIERTA&&inscriptos.includes(ev.id),loc=horaLocal(d);
   let acc;
-  if(ok)acc=confirmacion(ev,d);
+  if(ev.cancelado)acc=h('p',{},h('b',{},{es:'Encuentro cancelado',pt:'Encontro cancelado',en:'Meeting cancelled'}[LANG]));
+  else if(ok)acc=confirmacion(ev,d);
   else if(ABIERTA)acc=h('button',{type:'button',class:'boton boton--oro',onclick:()=>inscribir(ev.id)},S.btn);
   else acc=h('button',{type:'button',class:'boton',disabled:true},S.btnsoon);
   return h('article',{id:'ev-'+ev.id,class:'ag-evento'+(ev.foto?' ag-con-foto':'')},
     ev.flyer?flyer(ev,d):tile(d),
     h('div',{class:'ag-cuerpo'},
       h('h3',{},ev.titulo),
-      h('p',{class:'ag-cuando'},cap(cuando(d))),
-      loc&&h('p',{class:'ag-local'},S.yourtime+loc),
+      h('p',{class:'ag-cuando'},cap(cuandoRef(ev,d))),
+      h('p',{class:'ag-local'},S.yourtime+horaPropia(d)),
+      ev.disertantes&&h('p',{class:'ag-local'},{es:'Disertantes: ',pt:'Oradores: ',en:'Speakers: '}[LANG]+ev.disertantes),
       ev.desc&&ev.desc.split('\n\n').map(b=>h('p',{class:'ag-desc'+(/^(EN IDIOMA|EM PORTUGUÊS|IN PORTUGUESE)/.test(b)?' ag-idioma':'')},...b.split('\n').map((t,i)=>i?[h('br'),t]:t))),
       h('div',{class:'ag-acc'},acc)),
     ev.foto&&h('img',{class:'ag-foto'+(/sello/.test(ev.foto)?' ag-sello':'')+(/tapa|logo/.test(ev.foto)?' ag-contain':'')+(/duo|fernanda|ortiz/.test(ev.foto)?' ag-alto':''),src:ev.foto,alt:'',width:225,height:225,loading:'lazy',decoding:'async'}));
@@ -282,7 +289,22 @@ function render(foco){
   else{bar.hidden=true;bar.replaceChildren()}
   if(foco){const el=document.getElementById('conf-'+foco);if(el)el.focus()}
 }
+async function enviarD1(ev,p){
+  const r=await fetch('https://rgm-encuentros.alejandrofabriciomotta.workers.dev/inscripcion',{method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(8000),
+    body:JSON.stringify({fecha_inicio:ev.inicio,encuentro:ev.titulo,nombre:p.nombre,email:p.email,pais:p.pais,zona:Intl.DateTimeFormat().resolvedOptions().timeZone,idioma_pagina:LANG,consentimiento:'Sí'})});
+  const j=await r.json();
+  if(!j.ok)throw Object.assign(new Error('envio'),{codigo:j.error});
+}
 async function enviar(id,p){
+  const ev=EVENTOS.find(e=>e.id===id);
+  let enBase=true;
+  try{await enviarD1(ev,p)}catch(x){
+    if(x.codigo==='sin_cupo'){alert({es:'El cupo de este encuentro está completo.',pt:'As vagas deste encontro estão preenchidas.',en:'This meeting is fully booked.'}[LANG]);throw x}
+    enBase=false;
+  }
+  try{await enviarAviso(id,p)}catch(x){if(!enBase)throw x}
+}
+async function enviarAviso(id,p){
   const ev=EVENTOS.find(e=>e.id===id);
   const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
     body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'Inscripción RGM: '+ev.titulo,from_name:'Agenda RGM',
