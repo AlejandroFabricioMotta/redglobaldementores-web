@@ -32,7 +32,7 @@
   <div class="contenedor">
     <span class="sobretitulo">RGM Meetings</span>
     <h1>Upcoming meetings</h1>
-    <p class="bajada">Virtual meetings on Zoom. Register and we will show you straight away the day, the time and the link to join. Times are Argentina time, which does not change during the year.</p>
+    <p class="bajada">Virtual meetings on Zoom. Register to receive a reminder. On the day, you join through the Meeting Room. Times are Argentina time, which does not change during the year.</p>
     <p class="ag-aviso" id="avisoSoon" hidden>Online registration will open in the coming days. In the meantime, you can see the dates and times of each meeting.</p>
   </div>
 </section>
@@ -84,7 +84,6 @@
 // Clave pública de Web3Forms (se pega aquí cuando esté creada). Mientras esté vacía, la inscripción permanece cerrada.
 const WEB3FORMS_KEY='e11e56d0-c815-4648-836b-f7fee3804f06';
 const TZ='America/Argentina/Buenos_Aires';
-const ZOOM={id:'884 066 0626',url:'https://zoom.us/j/8840660626',codigo:'RGM'};
 const S={"flyeralt": "Meeting flyer: ", "loc": "en-GB", "btn": "Register", "btnsoon": "Registration opening soon", "confirmed": "Your registration is confirmed", "enter": "Join {when} using this link.", "open": "Open Zoom room", "idl": "Meeting ID", "code": "Passcode", "copy": "Copy", "copied": "Copied", "manual": "Select and copy", "yourtime": "Your time: ", "notyou": "Not me", "regas": "Registered as ", "err": "Please fill in every field and tick the box to continue.", "senderr": "We could not record your registration. Check your connection and try again.", "sending": "Sending…", "none": "There are no meetings scheduled at the moment.", "tz": "(Argentina time)", "soon": "Online registration will open in the coming days. In the meantime, you can see the dates and times of each meeting."};
 const LANG="en";
 const EVENTOS=[
@@ -244,11 +243,8 @@ function cuando(d){return `${fWd.format(d)} ${fD.format(d)} · ${fM.format(d)} �
 function confirmacion(ev,d){
   return h('div',{class:'ag-conf'},
     h('h4',{id:'conf-'+ev.id,tabindex:'-1'},S.confirmed),
-    h('p',{},S.enter.replace('{when}',cuando(d))),
-    h('div',{},h('a',{class:'boton boton--oro',href:ZOOM.url,target:'_blank',rel:'noopener'},S.open)),
-    h('dl',{class:'ag-sala'},
-      h('div',{},h('dt',{},S.idl),h('dd',{},ZOOM.id),h('button',{class:'boton boton--borde ag-mini',type:'button',onclick:e=>copiar(ZOOM.id.replace(/ /g,''),e.currentTarget)},S.copy)),
-      h('div',{},h('dt',{},S.code),h('dd',{},ZOOM.codigo),h('button',{class:'boton boton--borde ag-mini',type:'button',onclick:e=>copiar(ZOOM.codigo,e.currentTarget)},S.copy))));
+    h('p',{},'Join on {when} through the Meeting Room.'.replace('{when}',cuando(d))),
+    h('div',{},h('a',{class:'boton boton--oro',href:'../sala/'},'Go to the Meeting Room')));
 }
 function tile(d){return h('div',{class:'ag-tile','aria-hidden':'true'},h('span',{class:'wd'},fWd.format(d)),h('span',{class:'d'},fD.format(d)),h('span',{class:'m'},fM.format(d)),h('span',{class:'h'},fH.format(d)+' '+S.tz))}
 function flyer(ev,d){
@@ -351,5 +347,6 @@ document.getElementById('frm').addEventListener('submit',async e=>{
 render();
 </script>
 <script src="../../../es/encuentros/agenda/calendario.js?v=20261223a"></script>
+<script src="../../../es/encuentros/sala/tarjeta.js"></script>
 </body>
 </html>
