@@ -16,3 +16,5 @@
 .sala-datos{font-size:.85rem;color:var(--texto-suave)}
 .sala-zoom{margin-top:12px}
 .sala-link{background:none;border:0;padding:0;color:var(--oro-claro);text-decoration:underline;cursor:pointer;font:inherit}
+.sala .sala-otra{display:block;margin:14px auto 0}
+.sala .sala-otra[disabled]{opacity:.45;cursor:not-allowed}
