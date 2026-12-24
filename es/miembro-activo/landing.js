@@ -5,7 +5,12 @@
   function q(s){return Array.prototype.slice.call(document.querySelectorAll(s))}
 
   var regular=Date.now()>=Date.parse("2027-01-01T03:00:00Z");
-  if(regular)q(".compra-pagar").forEach(function(b){b.textContent=b.textContent.replace("u$s 50","u$s 100")});
+  if(regular){
+    q(".compra-pagar").forEach(function(b){b.textContent=b.textContent.replace("u$s 50","u$s 100")});
+    // Textos fijos de la landing: pasan solos al precio regular el 1/1/2027 (00:00 de Argentina)
+    q("[data-2027]").forEach(function(e){e.innerHTML=e.getAttribute("data-2027")});
+    q("[data-quitar2027]").forEach(function(e){e.parentNode.removeChild(e)});
+  }
 
   // Compra: abre la galería de pagos de Stripe (misma lógica que la página de beneficios)
   q(".compra").forEach(function(box){
