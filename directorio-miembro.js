@@ -1,5 +1,5 @@
 /* Directorio RGM: etiqueta «Miembro Activo» sobre la foto.
-   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026).
+   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20).
    La etiqueta se muestra hasta la fecha de vencimiento inclusive. */
 (function () {
   var VENCE = {
@@ -30,6 +30,7 @@
   "Liliana Arévalo": "2027-06-08",
   "Luis Carlos García Mercé": "2027-12-10",
   "Mariana Saadia": "2027-12-08",
+  "Maribel Belaval": "2030-12-29",
   "Maureen Villalobos Montero": "2027-09-18",
   "Mayrely Yubery Vivas": "2027-09-18",
   "Nelson de J. Rueda Restrepo": "2030-12-31",
