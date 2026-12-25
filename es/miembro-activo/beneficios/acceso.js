@@ -84,13 +84,21 @@
     e.preventDefault();
     var t = leer(); if (!t) { location.reload(); return; }
     var w = window.open("", "_blank");
+    if (w) {
+      try {
+        w.document.title = "Cargando su libro…";
+        var m = w.document.createElement("meta"); m.name = "viewport"; m.content = "width=device-width,initial-scale=1"; w.document.head.appendChild(m);
+        w.document.body.style.cssText = "margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;text-align:center;background:#1b2152;color:#fff;font:20px/1.5 system-ui,sans-serif";
+        w.document.body.textContent = "Cargando su libro… Puede demorar unos segundos.";
+      } catch (x) { /* si el navegador no lo permite, la pestaña queda en blanco como antes */ }
+    }
     try {
       var r = await fetch("https://claude-rgm.alejandrofabriciomotta.workers.dev/api/beneficio?f=" + encodeURIComponent(a.getAttribute("data-bf")), { headers: { Authorization: "Bearer " + t } });
       if (r.status === 401) { if (w) w.close(); borrar(); location.reload(); return; }
       if (!r.ok) throw new Error("x");
       var u = URL.createObjectURL(await r.blob());
       if (w) { w.location = u; } else { location.href = u; }
-    } catch (err) { if (w) w.close(); aviso("No pudimos abrir el libro. Probá de nuevo en unos minutos."); window.scrollTo(0, 0); }
+    } catch (err) { if (w) w.close(); aviso("No pudimos abrir el libro. Pruebe de nuevo en unos minutos."); window.scrollTo(0, 0); }
   });
 
   $("ben-salir").addEventListener("click", function () { salir(); location.reload(); });
