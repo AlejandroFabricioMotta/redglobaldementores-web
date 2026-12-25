@@ -20,6 +20,7 @@
 .ma .pack .t{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}.ma .pack ul{padding-left:20px;flex:1}
 .ma .pronto{align-self:flex-start;border:2px solid #d8c65a;color:#d8c65a;border-radius:999px;padding:8px 22px;font-weight:600}
 .ma .precio{font-size:38px;font-weight:700;line-height:1.1}.ma .precio small{font-size:15px;font-weight:400;display:block;margin-top:6px;line-height:1.45}.ma .precio s{font-size:22px;font-weight:400;opacity:.8;margin-right:8px}
+.ma .botones{display:flex;flex-wrap:wrap;gap:12px}.ma .botones .boton{flex:1 1 180px}
 .ma .prox{border:2px dashed #a79738;border-radius:16px;padding:24px;grid-column:1/-1}
 .ma .dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:center}
 .ma .lista{padding-left:22px;margin-top:18px;display:grid;gap:10px}.ma .nota{font-size:14px;margin-top:16px;max-width:70ch}.ma .nota.centro{margin-inline:auto}
