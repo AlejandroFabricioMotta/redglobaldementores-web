@@ -1,11 +1,12 @@
 /* Directorio RGM: etiqueta «Miembro Activo» sobre la foto.
-   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20).
+   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026).
    La etiqueta se muestra hasta la fecha de vencimiento inclusive. */
 (function () {
   var VENCE = {
   "Alberto Loyarte": "2027-09-18",
   "Alejandra Correa": "2027-09-10",
   "Alejandro Motta": "2030-12-31",
+  "Antonio Guimaraes": "2027-12-26",
   "Barbara Osorio Montoya": "2027-09-02",
   "Beatriz Santiago Gonzalez": "2027-10-23",
   "Carolina Gomez Zayas": "2027-07-03",
