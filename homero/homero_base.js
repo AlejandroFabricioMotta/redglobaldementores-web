@@ -256,9 +256,9 @@ window.HOMERO_BASE={
     "en": "How can I get certified?"
    },
    "a": {
-    "es": "Primero debe completar un programa formativo avalado por la Academia Global RGM. Hay tres niveles correlativos y usted abona solamente los que le faltan. Matrículas sin certificación previa: Trainee Mentor u$s 150, Professional Mentor u$s 450 y Expert Mentor u$s 950. Si ya es Trainee Mentor: Professional u$s 300 y Expert u$s 800. Si ya es Professional Mentor: Expert u$s 500. La matrícula no incluye la formación. Además hay certificaciones de especialidad. Después complete el formulario «Quiero certificarme» y la Academia le contactará. Si ya tiene amplia experiencia, puede solicitar una entrevista con la Academia.",
-    "pt": "Primeiro deve concluir um programa de formação reconhecido pela Academia Global RGM. Há três níveis sequenciais e paga apenas os que lhe faltam. Inscrição sem certificação prévia: Trainee Mentor USD 150, Professional Mentor USD 450 e Expert Mentor USD 950. Se já é Trainee Mentor: Professional USD 300 e Expert USD 800. Se já é Professional Mentor: Expert USD 500. A taxa de inscrição não inclui a formação. Há também certificações de especialidade. Depois preencha o formulário de certificação e a Academia entrará em contacto consigo. Se já tiver ampla experiência, pode pedir uma entrevista à Academia.",
-    "en": "First you need to complete a training programme endorsed by Academia Global RGM. There are three sequential levels and you pay only for those you do not yet hold. Fees with no previous certification: Trainee Mentor USD 150, Professional Mentor USD 450 and Expert Mentor USD 950. If you are already a Trainee Mentor: Professional USD 300 and Expert USD 800. If you are already a Professional Mentor: Expert USD 500. The fee does not include training. There are also specialist certifications. Then complete the certification form and the Academy will contact you. If you already have extensive experience, you can request an interview with the Academy."
+    "es": "Primero debe completar un programa formativo avalado por la Academia Global RGM. Hay tres niveles correlativos y usted abona solamente los que le faltan. Matrículas sin certificación previa: Trainee Mentor u$s 150, Professional Mentor u$s 450 y Expert Mentor u$s 950. Si ya es Trainee Mentor: Professional u$s 300 y Expert u$s 800. Si ya es Professional Mentor: Expert u$s 500. La matrícula no incluye la formación. Estos importes según su nivel valen solo para las matrículas de la página de Certificaciones. El Programa Intensivo cuesta u$s 1.200 para todos. Además hay certificaciones de especialidad. Después complete el formulario «Quiero certificarme» y la Academia le contactará. Si ya tiene amplia experiencia, puede solicitar una entrevista con la Academia.",
+    "pt": "Primeiro deve concluir um programa de formação reconhecido pela Academia Global RGM. Há três níveis sequenciais e paga apenas os que lhe faltam. Inscrição sem certificação prévia: Trainee Mentor USD 150, Professional Mentor USD 450 e Expert Mentor USD 950. Se já é Trainee Mentor: Professional USD 300 e Expert USD 800. Se já é Professional Mentor: Expert USD 500. A taxa de inscrição não inclui a formação. Estes valores consoante o nível aplicam-se apenas às taxas de inscrição da página de Certificações. O Programa Intensivo custa USD 1.200 para todos. Há também certificações de especialidade. Depois preencha o formulário de certificação e a Academia entrará em contacto consigo. Se já tiver ampla experiência, pode pedir uma entrevista à Academia.",
+    "en": "First you need to complete a training programme endorsed by Academia Global RGM. There are three sequential levels and you pay only for those you do not yet hold. Fees with no previous certification: Trainee Mentor USD 150, Professional Mentor USD 450 and Expert Mentor USD 950. If you are already a Trainee Mentor: Professional USD 300 and Expert USD 800. If you are already a Professional Mentor: Expert USD 500. The fee does not include training. These level-based amounts apply only to the registration fees on the Certifications page. The Intensive Programme costs USD 1,200 for everyone. There are also specialist certifications. Then complete the certification form and the Academy will contact you. If you already have extensive experience, you can request an interview with the Academy."
    },
    "enlaces": [
     {
@@ -287,6 +287,35 @@ window.HOMERO_BASE={
      "en": [
       "See the training programmes",
       "https://www.redglobaldementores.org/en/academia/programas/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "programa-intensivo",
+   "q": {
+    "es": "¿Cuánto cuesta el Programa Intensivo?",
+    "pt": "Quanto custa o Programa Intensivo?",
+    "en": "How much is the Intensive Programme?"
+   },
+   "a": {
+    "es": "El Programa Intensivo cuesta u$s 1.200 para todos. Incluye u$s 250 de formación y u$s 950 de matrícula de certificación como Expert Mentor. Solo se vende el combo.",
+    "pt": "O Programa Intensivo custa USD 1.200 para todos. Inclui USD 250 de formação e USD 950 de taxa de inscrição na certificação como Expert Mentor. Vende-se apenas o combo.",
+    "en": "The Intensive Programme costs USD 1,200 for everyone. Includes USD 250 for the training and USD 950 for the Expert Mentor certification registration fee. Only the combined package is sold."
+   },
+   "enlaces": [
+    {
+     "es": [
+      "Ver el Programa Intensivo",
+      "https://www.redglobaldementores.org/es/academia/elearning/"
+     ],
+     "pt": [
+      "Ver o Programa Intensivo",
+      "https://www.redglobaldementores.org/pt/academia/elearning/"
+     ],
+     "en": [
+      "See the Intensive Programme",
+      "https://www.redglobaldementores.org/en/academia/elearning/"
      ]
     }
    ]
