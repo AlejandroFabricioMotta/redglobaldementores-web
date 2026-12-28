@@ -1,5 +1,5 @@
 /* Directorio RGM: etiqueta «Miembro Activo» sobre la foto.
-   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026).
+   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026; Vladimir Estrada, el 27/12/2026).
    La etiqueta se muestra hasta la fecha de vencimiento inclusive. */
 (function () {
   var VENCE = {
@@ -41,6 +41,7 @@
   "Sonia Rojas Delgado": "2027-09-20",
   "Teresa del Carmen Niquén Aguilar": "2027-12-22",
   "Viola Edward": "2030-12-31",
+  "Vladimir Estrada": "2027-12-27",
   "Walter Tapia Stumpf": "2027-10-28",
   "Walter Tejada": "2027-09-27",
   "Zelma Acosta-Rubio": "2027-10-01"
