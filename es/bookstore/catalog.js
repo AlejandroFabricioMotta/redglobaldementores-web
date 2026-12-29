@@ -60,6 +60,18 @@ window.BOOKSTORE_CATALOG = [
   "portada": "../img/editorial/bk-el-gran-misterio-de-la-vida-v2.webp"
  },
  {
+  "titulo": "Después del umbral",
+  "precio": 5,
+  "oferta": null,
+  "idioma": "es",
+  "confirmado": true,
+  "tags": [],
+  "autor": "Alejandro Motta",
+  "id": "despues-del-umbral",
+  "ventas": 0,
+  "portada": "../img/editorial/bk-despues-del-umbral-v2.webp"
+ },
+ {
   "titulo": "Resumen Cierre Simposio de Mentoria 2026",
   "precio": 1,
   "oferta": null,
