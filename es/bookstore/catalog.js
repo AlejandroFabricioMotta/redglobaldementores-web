@@ -632,7 +632,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-25-diciembre-2025",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-25.webp"
@@ -646,7 +646,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-24-junio-2025",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-24.webp"
@@ -660,7 +660,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-23-mayo-2025",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-23.webp"
@@ -674,7 +674,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-22-abril-2025",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-22.webp"
@@ -688,7 +688,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-21-marzo-2025",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-21.webp"
@@ -702,7 +702,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-20-julio-2022",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-20.webp"
@@ -716,7 +716,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-19-junho-2022",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-19.webp"
@@ -730,7 +730,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-18-mayo-2022",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-18.webp"
@@ -744,7 +744,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-17-abril-2022",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-17.webp"
@@ -758,7 +758,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-16-marco-2022",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-16.webp"
@@ -772,7 +772,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-15-enero-2022",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-15.webp"
@@ -786,7 +786,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-14-diciembre-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-14.webp"
@@ -800,7 +800,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-13-noviembre-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-13.webp"
@@ -814,7 +814,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-12-septiembre-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-12.webp"
@@ -828,7 +828,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-11-agosto-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-11.webp"
@@ -842,7 +842,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-10-julio-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-10.webp"
@@ -856,7 +856,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-09-junio-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-09.webp"
@@ -870,7 +870,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-08-mayo-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-08.webp"
@@ -884,7 +884,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-07-abril-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-07.webp"
@@ -898,7 +898,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-06-marzo-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-06.webp"
@@ -912,7 +912,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-05-febrero-2021",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-05.webp"
@@ -926,7 +926,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-04-diciembre-2020",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-04.webp"
@@ -940,7 +940,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-03-noviembre-2020",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-03.webp"
@@ -954,7 +954,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-02-octubre-2020",
   "ventas": 0,
   "portada": "../img/editorial/bk-magazine-02.webp"
@@ -1530,7 +1530,7 @@ window.BOOKSTORE_CATALOG = [
   "tags": [
    "Magazines"
   ],
-  "autor": "Editorial RGM",
+  "autor": "Comunidad RGM",
   "id": "magazine-01-septiembre-2020",
   "portada": "../img/editorial/bk-magazine-01.webp"
  },
