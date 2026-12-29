@@ -75,8 +75,8 @@ window.BOOKSTORE_CATALOG = [
  },
  {
   "titulo": "Estándar Profesional de Competencias Mentorales",
-  "precio": 5,
-  "oferta": null,
+  "precio": 10,
+  "oferta": 5,
   "idioma": "es",
   "confirmado": true,
   "tags": [
@@ -185,8 +185,8 @@ window.BOOKSTORE_CATALOG = [
  },
  {
   "titulo": "15 Metacompetencias del Mentor",
-  "precio": 5,
-  "oferta": null,
+  "precio": 10,
+  "oferta": 5,
   "idioma": "es",
   "confirmado": true,
   "tags": [
@@ -199,8 +199,8 @@ window.BOOKSTORE_CATALOG = [
  },
  {
   "titulo": "Arquitectura Doctrinal de la Mentoria",
-  "precio": 5,
-  "oferta": null,
+  "precio": 10,
+  "oferta": 5,
   "idioma": "es",
   "confirmado": true,
   "tags": [
@@ -394,7 +394,7 @@ window.BOOKSTORE_CATALOG = [
  {
   "titulo": "Essential Guide to Mentoring",
   "precio": 10,
-  "oferta": null,
+  "oferta": 5,
   "idioma": "en",
   "confirmado": false,
   "tags": [
