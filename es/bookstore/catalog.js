@@ -84,6 +84,8 @@ window.BOOKSTORE_CATALOG = [
   ],
   "autor": "Academia Global",
   "id": "estandar-profesional-de-competencias-mentorales",
+  "sticker": "oferta",
+  "stickerTop": 54,
   "ventas": 0,
   "portada": "../img/editorial/bk-estandar-profesional.webp"
  },
@@ -98,6 +100,8 @@ window.BOOKSTORE_CATALOG = [
   ],
   "autor": "Academia Global",
   "id": "guia-essencial-para-a-mentoria",
+  "sticker": "oferta",
+  "stickerTop": 1.5,
   "ventas": 0,
   "portada": "../img/editorial/bk-guia-essencial-para-a-mentoria.webp"
  },
@@ -194,6 +198,8 @@ window.BOOKSTORE_CATALOG = [
   ],
   "autor": "Academia Global",
   "id": "15-metacompetencias-del-mentor",
+  "sticker": "oferta",
+  "stickerTop": 64,
   "ventas": 0,
   "portada": "../img/editorial/15-metacompetencias.webp"
  },
@@ -208,6 +214,8 @@ window.BOOKSTORE_CATALOG = [
   ],
   "autor": "Academia Global",
   "id": "arquitectura-doctrinal-de-la-mentoria",
+  "sticker": "oferta",
+  "stickerTop": 40,
   "ventas": 0,
   "portada": "../img/editorial/arquitectura-doctrinal.webp"
  },
@@ -402,6 +410,8 @@ window.BOOKSTORE_CATALOG = [
   ],
   "autor": "Academia Global",
   "id": "essential-guide-to-mentoring",
+  "sticker": "oferta",
+  "stickerTop": 1.5,
   "ventas": 0,
   "portada": "../img/editorial/bk-essential-guide-to-mentoring.webp"
  },
@@ -1051,6 +1061,8 @@ window.BOOKSTORE_CATALOG = [
   ],
   "autor": "Esther Sadin",
   "id": "cuando-las-culturas-se-encuentran",
+  "sticker": "destacado",
+  "stickerTop": 46,
   "ventas": 0,
   "portada": "../img/editorial/bk-cuando-las-culturas-se-encuentran.webp"
  },
@@ -1519,6 +1531,8 @@ window.BOOKSTORE_CATALOG = [
   "tags": [],
   "autor": "Maribel Belaval",
   "id": "secretos-de-mi-bello-atardecer",
+  "sticker": "destacado",
+  "stickerTop": 42,
   "portada": "../img/editorial/bk-secretos-de-mi-bello-atardecer.webp"
  },
  {
@@ -1552,6 +1566,8 @@ window.BOOKSTORE_CATALOG = [
   "tags": [],
   "autor": "Fernanda Ferreira",
   "id": "a-arquitetura-da-mentoria",
+  "sticker": "nuevo",
+  "stickerTop": 47,
   "portada": "../img/editorial/bk-a-arquitetura-da-mentoria.webp"
  },
  {

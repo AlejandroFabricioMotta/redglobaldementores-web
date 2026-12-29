@@ -43,8 +43,15 @@
   function isOwned(id) { return S.owned.indexOf(id) >= 0; }
   function url(w) { return BASE + 'obra/' + w.id + '/'; }
   function autorUrl(a) { return BASE + 'autor/' + slug(a) + '/'; }
+  var STK = { oferta: ['Oferta', '32%', '72px'], destacado: ['Destacado del mes', '50%', '96px'], nuevo: ['Nuevo', '40%', '80px'] };
+  function sticker(w) {
+    var s = STK[w.sticker];
+    if (!s) return '';
+    return '<img src="' + BASE + '../img/editorial/stickers/' + w.sticker + '.png" alt="' + s[0] + '" style="position:absolute;left:3%;top:' + (w.stickerTop || 2) + '%;width:' + s[1] + ';min-width:' + s[2] + ';height:auto;object-fit:fill;box-shadow:0 2px 8px rgba(0,0,0,.45)">';
+  }
   function portada(w, ins) {
     var tipo = tipoDe(w), c = PAL[tipo] || PAL.Libros, b = '';
+    var st = ins && !isOwned(w.id) ? sticker(w) : '';
     if (ins) {
       if (isOwned(w.id)) b = '<span class="bk-ins--mio">En tu biblioteca</span>';
       else if (esGratis(w)) b = '<span>Gratis</span>';
@@ -52,7 +59,7 @@
     }
     var cuerpo = w.portada ? '<img src="' + esc(BASE + w.portada) + '" alt="Portada de ' + esc(w.titulo) + '" loading="lazy">'
       : '<div class="bk-gen" style="--g1:' + c[0] + ';--g2:' + c[1] + '"><small>' + esc(LBL[tipo]) + '</small><b>' + esc(w.titulo) + '</b><i></i></div>';
-    return '<div class="bk-portada">' + cuerpo + (b ? '<div class="bk-ins">' + b + '</div>' : '') + '</div>';
+    return '<div class="bk-portada">' + cuerpo + (b && !st ? '<div class="bk-ins">' + b + '</div>' : '') + st + '</div>';
   }
   function card(w) {
     return '<a class="bk-card" href="' + esc(url(w)) + '" data-id="' + esc(w.id) + '">' + portada(w, true) + '<h3 class="bk-titulo">' + esc(w.titulo) + '</h3>' +
