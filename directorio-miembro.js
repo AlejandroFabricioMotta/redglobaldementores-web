@@ -1,5 +1,5 @@
 /* Directorio RGM: etiqueta «Miembro Activo» sobre la foto.
-   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026; Vladimir Estrada, el 27/12/2026; Miguel Perez Figuera, el 28/12/2026; Laura Choriego de Miranda, el 30/12/2026 (dato aprobado por Ale)).
+   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026; Vladimir Estrada, el 27/12/2026; Miguel Perez Figuera, el 28/12/2026; Laura Choriego de Miranda, el 30/12/2026 (dato aprobado por Ale); Niurka Perez Gonzalez, el 30/12/2026 (dato aprobado por Ale)).
    La etiqueta se muestra hasta la fecha de vencimiento inclusive. */
 (function () {
   var VENCE = {
@@ -37,6 +37,7 @@
   "Mayrely Yubery Vivas": "2027-09-18",
   "Miguel Perez Figuera": "2027-12-28",
   "Nelson de J. Rueda Restrepo": "2030-12-31",
+  "Niurka Perez Gonzalez": "2027-12-30",
   "Rosa De Vincentis": "2027-12-21",
   "Roxana Alvarez": "2027-09-18",
   "Serafín Contreras Galeano": "2027-12-18",
