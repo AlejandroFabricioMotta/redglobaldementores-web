@@ -1,5 +1,5 @@
 /* Directorio RGM: etiqueta «Miembro Activo» sobre la foto.
-   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026; Vladimir Estrada, el 27/12/2026; Miguel Perez Figuera, el 28/12/2026).
+   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026; Vladimir Estrada, el 27/12/2026; Miguel Perez Figuera, el 28/12/2026; Laura Choriego de Miranda, el 30/12/2026 (dato aprobado por Ale)).
    La etiqueta se muestra hasta la fecha de vencimiento inclusive. */
 (function () {
   var VENCE = {
@@ -27,6 +27,7 @@
   "Jesús Antonio Landáez Camejo": "2027-12-20",
   "Josep Maria Verdaguer Lopez": "2027-10-30",
   "José Manuel Bustos": "2027-10-23",
+  "Laura Choriego de Miranda": "2027-12-30",
   "Laura Vanegas Hincapie": "2027-09-02",
   "Liliana Arévalo": "2027-06-08",
   "Luis Carlos García Mercé": "2027-12-10",
