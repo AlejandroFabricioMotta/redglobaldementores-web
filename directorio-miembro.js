@@ -1,5 +1,5 @@
 /* Directorio RGM: etiqueta «Miembro Activo» sobre la foto.
-   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026; Vladimir Estrada, el 27/12/2026; Miguel Perez Figuera, el 28/12/2026; Laura Choriego de Miranda, el 30/12/2026 (dato aprobado por Ale); Niurka Perez Gonzalez, el 30/12/2026 (dato aprobado por Ale); Dora Consuelo Rozo Cruz, el 30/12/2026 (dato aprobado por Ale)).
+   Fuente: D1, base alumnos, columnas «Miembro Activo» y «Miembro Activo vence» (leídas el 24/12/2026, 17:20; Antonio Guimaraes agregado el 26/12/2026; Vladimir Estrada, el 27/12/2026; Miguel Perez Figuera, el 28/12/2026; Laura Choriego de Miranda, el 30/12/2026 (dato aprobado por Ale); Niurka Perez Gonzalez, el 30/12/2026 (dato aprobado por Ale); Dora Consuelo Rozo Cruz, el 30/12/2026 (dato aprobado por Ale); Guillermo Defilippi y María Victoria Manjarrés, el 31/12/2026 (pedido de Ale)).
    La etiqueta se muestra hasta la fecha de vencimiento inclusive. */
 (function () {
   var VENCE = {
@@ -23,6 +23,7 @@
   "Esther Elizabeth Sadin Gadhai Guillén": "2027-12-18",
   "Etna Martínez": "2027-03-06",
   "Ferran L. Tognetta": "2027-11-06",
+  "Guillermo Miguel Defilippi Rodriguez": "2027-12-31",
   "Ines Cristina Gregorio De Cinacchi": "2027-12-14",
   "Ivonne Virginia Espinosa Ubilla": "2027-05-30",
   "Jesús Antonio Landáez Camejo": "2027-12-20",
@@ -33,6 +34,7 @@
   "Liliana Arévalo": "2027-06-08",
   "Luis Carlos García Mercé": "2027-12-10",
   "Mariana Saadia": "2027-12-08",
+  "María Victoria Manjarrés Betancour": "2027-12-31",
   "Maribel Belaval": "2030-12-29",
   "Maureen Villalobos Montero": "2027-09-18",
   "Mayrely Yubery Vivas": "2027-09-18",
